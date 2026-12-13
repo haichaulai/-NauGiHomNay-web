@@ -1,10 +1,10 @@
 name: Validate recipes
 on:
   pull_request:
-    paths: ["Data/**", "scripts/validate_recipes.py"]
+    paths: ["data/**", "scripts/validate_recipes.py"]
   push:
     branches: [main]
-    paths: ["Data/**"]
+    paths: ["data/**"]
 jobs:
   validate:
     runs-on: ubuntu-latest
