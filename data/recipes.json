@@ -1,0 +1,1213 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-13",
+  "recipes": [
+    {
+      "id": "pho-bo",
+      "name": "Phở bò",
+      "nameEn": "Beef pho",
+      "emoji": "🍜",
+      "region": "bac",
+      "category": "mon_nuoc",
+      "mealTimes": ["sang", "toi"],
+      "weather": ["lanh", "mat", "mua"],
+      "prepMinutes": 30,
+      "cookMinutes": 180,
+      "servings": 4,
+      "difficulty": 3,
+      "summary": "Nước dùng ninh xương bò thơm quế hồi, bánh phở mềm, thịt bò tái chín. Ấm bụng ngày se lạnh.",
+      "ingredients": [
+        { "name": "Xương ống bò", "amount": "1,5 kg" },
+        { "name": "Thịt bò thăn", "amount": "300 g" },
+        { "name": "Bánh phở", "amount": "800 g" },
+        { "name": "Hành tây, gừng", "amount": "1 củ mỗi loại" },
+        { "name": "Quế, hồi, thảo quả", "amount": "1 nhúm" },
+        { "name": "Hành lá, rau thơm", "amount": "1 bó" },
+        { "name": "Nước mắm, muối", "amount": "vừa đủ" }
+      ],
+      "steps": [
+        "Chần xương bò qua nước sôi 5 phút, rửa sạch để nước dùng trong.",
+        "Nướng thơm gừng, hành tây; rang quế, hồi, thảo quả cho dậy mùi rồi cho vào túi lọc.",
+        "Ninh xương với 4 lít nước ở lửa nhỏ ít nhất 3 tiếng, thường xuyên vớt bọt; nêm nước mắm, muối.",
+        "Thái mỏng thịt bò. Trụng bánh phở, xếp thịt lên trên.",
+        "Chan nước dùng thật sôi để thịt chín tái, rắc hành lá, ăn kèm rau thơm, chanh, ớt."
+      ],
+      "tags": ["nước dùng", "món sáng", "kinh điển"],
+      "image": null
+    },
+    {
+      "id": "bun-cha",
+      "name": "Bún chả",
+      "nameEn": "Grilled pork with noodles",
+      "emoji": "🥢",
+      "region": "bac",
+      "category": "mon_nuoc",
+      "mealTimes": ["trua"],
+      "weather": ["mat", "am", "nong"],
+      "prepMinutes": 40,
+      "cookMinutes": 25,
+      "servings": 4,
+      "difficulty": 2,
+      "summary": "Chả viên và thịt ba chỉ nướng than thơm lừng, chấm nước mắm chua ngọt cùng bún và rau sống.",
+      "ingredients": [
+        { "name": "Thịt ba chỉ", "amount": "400 g" },
+        { "name": "Thịt nạc vai xay", "amount": "300 g" },
+        { "name": "Bún tươi", "amount": "800 g" },
+        { "name": "Hành tím, tỏi", "amount": "4 tép mỗi loại" },
+        { "name": "Nước mắm, đường, giấm", "amount": "vừa đủ" },
+        { "name": "Đu đủ xanh, cà rốt", "amount": "1 ít" },
+        { "name": "Rau sống các loại", "amount": "1 rổ" }
+      ],
+      "steps": [
+        "Thái mỏng ba chỉ, viên thịt xay thành chả dẹt; ướp cả hai với hành tỏi băm, nước mắm, đường, tiêu, dầu ăn trong 30 phút.",
+        "Nướng trên than hoa hoặc nồi chiên không dầu 200°C khoảng 15–20 phút đến khi vàng xém.",
+        "Pha nước chấm: 1 nước mắm, 1 đường, 1 giấm, 4 nước ấm; thêm đu đủ, cà rốt thái lát mỏng.",
+        "Thả thịt nướng vào bát nước chấm, ăn cùng bún và rau sống."
+      ],
+      "tags": ["nướng", "món trưa"],
+      "image": null
+    },
+    {
+      "id": "bun-thang",
+      "name": "Bún thang",
+      "nameEn": "Hanoi chicken & egg noodle soup",
+      "emoji": "🍲",
+      "region": "bac",
+      "category": "mon_nuoc",
+      "mealTimes": ["sang", "trua"],
+      "weather": ["lanh", "mat"],
+      "prepMinutes": 45,
+      "cookMinutes": 60,
+      "servings": 4,
+      "difficulty": 3,
+      "summary": "Món bún thanh tao với gà xé, trứng tráng thái chỉ, giò lụa và nước dùng trong veo.",
+      "ingredients": [
+        { "name": "Gà ta", "amount": "1/2 con" },
+        { "name": "Trứng gà", "amount": "3 quả" },
+        { "name": "Giò lụa", "amount": "200 g" },
+        { "name": "Bún sợi nhỏ", "amount": "600 g" },
+        { "name": "Nấm hương", "amount": "5 cái" },
+        { "name": "Hành lá, rau răm", "amount": "1 ít" }
+      ],
+      "steps": [
+        "Luộc gà với gừng và hành nướng, vớt ra xé sợi; giữ lại nước luộc làm nước dùng.",
+        "Đánh trứng, tráng thật mỏng rồi cuộn lại thái chỉ. Giò lụa, nấm hương thái sợi.",
+        "Nêm nước dùng vừa ăn, đun sôi lại cho trong.",
+        "Xếp bún, gà, trứng, giò, nấm vào bát, chan nước dùng, thêm hành lá, rau răm."
+      ],
+      "tags": ["thanh đạm", "Hà Nội"],
+      "image": null
+    },
+    {
+      "id": "bun-rieu-cua",
+      "name": "Bún riêu cua",
+      "nameEn": "Crab paste noodle soup",
+      "emoji": "🦀",
+      "region": "bac",
+      "category": "mon_nuoc",
+      "mealTimes": ["sang", "trua"],
+      "weather": ["am", "nong", "mat"],
+      "prepMinutes": 40,
+      "cookMinutes": 40,
+      "servings": 4,
+      "difficulty": 2,
+      "summary": "Nước dùng chua dịu từ cà chua và giấm bỗng, gạch cua đóng tảng béo ngậy.",
+      "ingredients": [
+        { "name": "Cua đồng xay", "amount": "500 g" },
+        { "name": "Cà chua", "amount": "4 quả" },
+        { "name": "Đậu phụ", "amount": "3 bìa" },
+        { "name": "Bún tươi", "amount": "800 g" },
+        { "name": "Giấm bỗng hoặc me", "amount": "2 thìa" },
+        { "name": "Hành khô, mắm tôm, rau sống", "amount": "vừa đủ" }
+      ],
+      "steps": [
+        "Lọc cua xay với 2 lít nước lạnh, bỏ bã, thêm chút muối.",
+        "Đun lửa vừa, khuấy nhẹ đến khi gạch cua nổi thành mảng thì hạ lửa nhỏ.",
+        "Phi hành, xào cà chua cho mềm rồi thả vào nồi; thêm đậu phụ rán và giấm bỗng, nêm vừa.",
+        "Chan nước riêu lên bún, ăn với rau sống và chút mắm tôm."
+      ],
+      "tags": ["chua thanh", "giải nhiệt"],
+      "image": null
+    },
+    {
+      "id": "canh-cua-rau-day",
+      "name": "Canh cua rau đay mồng tơi",
+      "nameEn": "Crab soup with jute & malabar spinach",
+      "emoji": "🥬",
+      "region": "bac",
+      "category": "canh",
+      "mealTimes": ["trua", "toi"],
+      "weather": ["nong", "am"],
+      "prepMinutes": 25,
+      "cookMinutes": 15,
+      "servings": 4,
+      "difficulty": 1,
+      "summary": "Bát canh xanh mát, ngọt từ cua đồng — món giải nhiệt kinh điển mùa hè miền Bắc.",
+      "ingredients": [
+        { "name": "Cua đồng xay", "amount": "300 g" },
+        { "name": "Rau đay", "amount": "1 bó" },
+        { "name": "Rau mồng tơi", "amount": "1 bó" },
+        { "name": "Mướp", "amount": "1 quả (tùy chọn)" },
+        { "name": "Muối, nước mắm", "amount": "vừa đủ" }
+      ],
+      "steps": [
+        "Lọc cua với 1,5 lít nước, thêm chút muối.",
+        "Đun lửa vừa, khuấy đều tay đến khi gạch cua nổi lên.",
+        "Cho rau đay, mồng tơi, mướp đã thái vào, đun sôi lại 3 phút.",
+        "Nêm nước mắm vừa ăn, tắt bếp. Ngon nhất ăn kèm cà pháo."
+      ],
+      "tags": ["giải nhiệt", "cơm nhà"],
+      "image": null
+    },
+    {
+      "id": "banh-cuon",
+      "name": "Bánh cuốn nhân thịt",
+      "nameEn": "Steamed rice rolls",
+      "emoji": "🥟",
+      "region": "bac",
+      "category": "an_vat",
+      "mealTimes": ["sang", "chieu"],
+      "weather": ["mat", "am", "nong"],
+      "prepMinutes": 30,
+      "cookMinutes": 40,
+      "servings": 3,
+      "difficulty": 2,
+      "summary": "Lớp bánh mỏng mềm cuộn nhân thịt mộc nhĩ, rắc hành phi, chấm nước mắm pha.",
+      "ingredients": [
+        { "name": "Bột gạo", "amount": "300 g" },
+        { "name": "Bột năng", "amount": "50 g" },
+        { "name": "Thịt nạc băm", "amount": "250 g" },
+        { "name": "Mộc nhĩ", "amount": "15 g" },
+        { "name": "Hành khô", "amount": "5 củ" },
+        { "name": "Giò lụa, rau thơm", "amount": "tùy thích" }
+      ],
+      "steps": [
+        "Pha bột gạo, bột năng với 700 ml nước và chút muối, để nghỉ 30 phút.",
+        "Xào thịt băm với mộc nhĩ, hành khô, nêm vừa làm nhân.",
+        "Tráng một lớp bột mỏng trên chảo chống dính có nắp đậy 1 phút cho chín.",
+        "Lật bánh ra thớt, cho nhân và cuộn lại; rắc hành phi, ăn với nước mắm pha."
+      ],
+      "tags": ["món sáng"],
+      "image": null
+    },
+    {
+      "id": "nem-ran",
+      "name": "Nem rán",
+      "nameEn": "Fried spring rolls",
+      "emoji": "🌯",
+      "region": "bac",
+      "category": "mon_man",
+      "mealTimes": ["trua", "toi"],
+      "weather": ["lanh", "mat", "mua"],
+      "prepMinutes": 45,
+      "cookMinutes": 20,
+      "servings": 4,
+      "difficulty": 2,
+      "summary": "Vỏ giòn rụm, nhân thịt miến mộc nhĩ đậm đà — món không thể thiếu ngày sum họp.",
+      "ingredients": [
+        { "name": "Thịt nạc vai xay", "amount": "400 g" },
+        { "name": "Bánh đa nem", "amount": "30 lá" },
+        { "name": "Miến dong", "amount": "50 g" },
+        { "name": "Mộc nhĩ, nấm hương", "amount": "20 g" },
+        { "name": "Cà rốt, su hào", "amount": "1 củ mỗi loại" },
+        { "name": "Trứng gà", "amount": "2 quả" }
+      ],
+      "steps": [
+        "Ngâm mềm miến, mộc nhĩ, nấm rồi cắt nhỏ; cà rốt, su hào thái sợi và vắt ráo.",
+        "Trộn tất cả với thịt, trứng, hành, tiêu, nước mắm.",
+        "Cuộn nhân vào bánh đa nem thật chặt tay.",
+        "Rán ngập dầu lửa vừa đến khi vàng giòn, để ráo; ăn với bún, rau sống và nước chấm."
+      ],
+      "tags": ["ngày lễ", "chiên"],
+      "image": null
+    },
+    {
+      "id": "xoi-xeo",
+      "name": "Xôi xéo",
+      "nameEn": "Sticky rice with mung bean",
+      "emoji": "🍚",
+      "region": "bac",
+      "category": "com",
+      "mealTimes": ["sang"],
+      "weather": ["lanh", "mat", "am"],
+      "prepMinutes": 480,
+      "cookMinutes": 45,
+      "servings": 4,
+      "difficulty": 2,
+      "summary": "Xôi nếp vàng nghệ, đậu xanh đánh nhuyễn thái mỏng, hành phi giòn và mỡ hành.",
+      "ingredients": [
+        { "name": "Gạo nếp", "amount": "500 g" },
+        { "name": "Đậu xanh bỏ vỏ", "amount": "200 g" },
+        { "name": "Nghệ tươi", "amount": "1 nhánh" },
+        { "name": "Hành khô", "amount": "6 củ" },
+        { "name": "Muối, mỡ hoặc dầu", "amount": "vừa đủ" }
+      ],
+      "steps": [
+        "Ngâm gạo nếp với nước cốt nghệ và đậu xanh riêng qua đêm.",
+        "Hấp chín đậu xanh, giã nhuyễn với chút muối, nắm thành nắm chặt.",
+        "Đồ xôi khoảng 30 phút, giữa chừng xới đều và rưới chút mỡ.",
+        "Xới xôi ra, thái mỏng nắm đậu phủ lên, rưới mỡ hành và rắc hành phi."
+      ],
+      "tags": ["món sáng", "chay được"],
+      "image": null
+    },
+    {
+      "id": "thit-dong",
+      "name": "Thịt đông",
+      "nameEn": "Jellied pork",
+      "emoji": "🧊",
+      "region": "bac",
+      "category": "mon_man",
+      "mealTimes": ["trua", "toi"],
+      "weather": ["lanh"],
+      "prepMinutes": 20,
+      "cookMinutes": 90,
+      "servings": 6,
+      "difficulty": 2,
+      "summary": "Món đặc trưng mùa đông Tết miền Bắc: thịt chân giò, bì lợn, mộc nhĩ đông trong veo.",
+      "ingredients": [
+        { "name": "Chân giò", "amount": "1 kg" },
+        { "name": "Bì lợn", "amount": "200 g" },
+        { "name": "Mộc nhĩ, nấm hương", "amount": "30 g" },
+        { "name": "Hạt tiêu, nước mắm", "amount": "vừa đủ" }
+      ],
+      "steps": [
+        "Chần chân giò và bì, rửa sạch, chặt miếng vừa ăn.",
+        "Ninh nhỏ lửa với nước mắm, tiêu trong 1 tiếng, vớt bọt kỹ để nước trong.",
+        "Cho mộc nhĩ, nấm vào đun thêm 15 phút.",
+        "Múc ra bát, để nguội rồi cho vào ngăn mát đến khi đông lại."
+      ],
+      "tags": ["Tết", "mùa đông"],
+      "image": null
+    },
+    {
+      "id": "bun-dau-mam-tom",
+      "name": "Bún đậu mắm tôm",
+      "nameEn": "Tofu & noodles with shrimp paste",
+      "emoji": "🍢",
+      "region": "bac",
+      "category": "an_vat",
+      "mealTimes": ["trua", "chieu"],
+      "weather": ["am", "nong", "mat"],
+      "prepMinutes": 20,
+      "cookMinutes": 20,
+      "servings": 3,
+      "difficulty": 1,
+      "summary": "Đậu rán vàng giòn, bún lá, chả cốm, thịt luộc chấm mắm tôm đánh bông.",
+      "ingredients": [
+        { "name": "Đậu phụ", "amount": "6 bìa" },
+        { "name": "Bún lá", "amount": "600 g" },
+        { "name": "Thịt chân giò luộc", "amount": "300 g" },
+        { "name": "Mắm tôm, chanh, đường, ớt", "amount": "vừa đủ" },
+        { "name": "Rau kinh giới, tía tô", "amount": "1 bó" }
+      ],
+      "steps": [
+        "Cắt đậu miếng vừa, rán ngập dầu đến khi vàng giòn.",
+        "Luộc chân giò chín tới, thái mỏng.",
+        "Pha mắm tôm với đường, chanh, chút dầu nóng, đánh đến khi nổi bọt.",
+        "Bày bún, đậu, thịt, rau ra mẹt và chấm cùng mắm tôm."
+      ],
+      "tags": ["ăn cùng bạn bè"],
+      "image": null
+    },
+    {
+      "id": "ca-kho-rieng",
+      "name": "Cá kho riềng",
+      "nameEn": "Braised fish with galangal",
+      "emoji": "🐟",
+      "region": "bac",
+      "category": "mon_man",
+      "mealTimes": ["trua", "toi"],
+      "weather": ["lanh", "mat", "mua"],
+      "prepMinutes": 20,
+      "cookMinutes": 90,
+      "servings": 4,
+      "difficulty": 2,
+      "summary": "Cá trắm kho nhừ với riềng, thịt ba chỉ, nước hàng sánh — đưa cơm ngày lạnh.",
+      "ingredients": [
+        { "name": "Cá trắm", "amount": "800 g" },
+        { "name": "Thịt ba chỉ", "amount": "150 g" },
+        { "name": "Riềng", "amount": "1 nhánh lớn" },
+        { "name": "Nước mắm, đường, nước hàng", "amount": "vừa đủ" },
+        { "name": "Ớt, tiêu", "amount": "tùy thích" }
+      ],
+      "steps": [
+        "Làm sạch cá, khử tanh bằng nước muối loãng; cắt khúc.",
+        "Ướp cá với nước mắm, nước hàng, tiêu trong 30 phút.",
+        "Lót riềng thái lát dưới đáy nồi, xếp ba chỉ và cá lên trên.",
+        "Đổ nước xâm xấp, kho nhỏ lửa 1–1,5 tiếng đến khi nước sánh lại."
+      ],
+      "tags": ["cơm nhà", "kho"],
+      "image": null
+    },
+    {
+      "id": "bun-bo-hue",
+      "name": "Bún bò Huế",
+      "nameEn": "Hue spicy beef noodle soup",
+      "emoji": "🌶️",
+      "region": "trung",
+      "category": "mon_nuoc",
+      "mealTimes": ["sang", "trua"],
+      "weather": ["lanh", "mat", "mua"],
+      "prepMinutes": 40,
+      "cookMinutes": 150,
+      "servings": 5,
+      "difficulty": 3,
+      "summary": "Nước dùng cay nồng mùi sả và mắm ruốc, bắp bò, giò heo, sợi bún to.",
+      "ingredients": [
+        { "name": "Bắp bò", "amount": "500 g" },
+        { "name": "Giò heo", "amount": "1 cái" },
+        { "name": "Xương heo", "amount": "1 kg" },
+        { "name": "Sả", "amount": "6 cây" },
+        { "name": "Mắm ruốc Huế", "amount": "2 thìa" },
+        { "name": "Bún sợi to", "amount": "1 kg" },
+        { "name": "Sa tế, ớt bột", "amount": "vừa đủ" }
+      ],
+      "steps": [
+        "Chần xương, giò, bắp bò; ninh cùng sả đập dập trong 2 tiếng.",
+        "Hòa mắm ruốc với nước, để lắng, chỉ lấy phần nước trong cho vào nồi.",
+        "Phi sả băm với ớt bột làm dầu điều sa tế, cho vào nồi nước dùng.",
+        "Vớt bắp bò thái mỏng; chan nước dùng lên bún cùng giò, thịt, rau sống."
+      ],
+      "tags": ["cay", "Huế"],
+      "image": null
+    },
+    {
+      "id": "mi-quang",
+      "name": "Mì Quảng",
+      "nameEn": "Quang-style turmeric noodles",
+      "emoji": "🍝",
+      "region": "trung",
+      "category": "mon_nuoc",
+      "mealTimes": ["sang", "trua"],
+      "weather": ["am", "nong", "mat"],
+      "prepMinutes": 30,
+      "cookMinutes": 40,
+      "servings": 4,
+      "difficulty": 2,
+      "summary": "Sợi mì vàng nghệ, ít nước dùng sánh đậm, tôm thịt, đậu phộng rang và bánh tráng mè.",
+      "ingredients": [
+        { "name": "Mì Quảng", "amount": "600 g" },
+        { "name": "Tôm", "amount": "300 g" },
+        { "name": "Thịt ba chỉ", "amount": "300 g" },
+        { "name": "Nghệ, hành tím", "amount": "1 ít" },
+        { "name": "Đậu phộng rang, bánh tráng mè", "amount": "vừa đủ" },
+        { "name": "Rau sống, bắp chuối", "amount": "1 rổ" }
+      ],
+      "steps": [
+        "Ướp tôm, thịt với nghệ, hành tím, nước mắm trong 20 phút.",
+        "Phi thơm hành, xào săn tôm thịt, thêm ít nước, đun lửa nhỏ 20 phút.",
+        "Trụng mì, cho rau sống xuống dưới, mì lên trên.",
+        "Chan một ít nước dùng sệt, rắc đậu phộng, ăn kèm bánh tráng mè bẻ nhỏ."
+      ],
+      "tags": ["Quảng Nam", "Đà Nẵng"],
+      "image": null
+    },
+    {
+      "id": "com-hen",
+      "name": "Cơm hến",
+      "nameEn": "Baby clam rice",
+      "emoji": "🐚",
+      "region": "trung",
+      "category": "com",
+      "mealTimes": ["sang", "trua"],
+      "weather": ["nong", "am"],
+      "prepMinutes": 30,
+      "cookMinutes": 20,
+      "servings": 4,
+      "difficulty": 2,
+      "summary": "Cơm nguội trộn hến xào, rau thơm, tóp mỡ, đậu phộng và chan nước hến ngọt mát.",
+      "ingredients": [
+        { "name": "Hến", "amount": "1 kg" },
+        { "name": "Cơm nguội", "amount": "4 chén" },
+        { "name": "Rau thơm, bắp chuối, khế", "amount": "1 rổ" },
+        { "name": "Đậu phộng rang, tóp mỡ", "amount": "vừa đủ" },
+        { "name": "Mắm ruốc, ớt", "amount": "tùy thích" }
+      ],
+      "steps": [
+        "Ngâm hến cho nhả cát, luộc chín, giữ lại nước luộc.",
+        "Đãi lấy thịt hến, xào nhanh với hành, nêm vừa.",
+        "Cho cơm nguội vào bát, thêm hến, rau, đậu phộng, tóp mỡ, mắm ruốc.",
+        "Chan nước hến nóng, ăn ngay."
+      ],
+      "tags": ["Huế", "dân dã"],
+      "image": null
+    },
+    {
+      "id": "banh-beo",
+      "name": "Bánh bèo chén",
+      "nameEn": "Water fern cakes",
+      "emoji": "🥣",
+      "region": "trung",
+      "category": "an_vat",
+      "mealTimes": ["chieu", "sang"],
+      "weather": ["am", "nong", "mat"],
+      "prepMinutes": 30,
+      "cookMinutes": 30,
+      "servings": 4,
+      "difficulty": 2,
+      "summary": "Những chén bánh nhỏ mềm mịn, phủ tôm chấy đỏ, tóp mỡ giòn, chan nước mắm ngọt.",
+      "ingredients": [
+        { "name": "Bột gạo", "amount": "250 g" },
+        { "name": "Bột năng", "amount": "30 g" },
+        { "name": "Tôm khô hoặc tôm tươi", "amount": "150 g" },
+        { "name": "Tóp mỡ, hành lá", "amount": "vừa đủ" },
+        { "name": "Nước mắm, đường, ớt", "amount": "vừa đủ" }
+      ],
+      "steps": [
+        "Pha bột với 600 ml nước, chút muối, để nghỉ 30 phút.",
+        "Làm nóng chén nhỏ trong xửng hấp, đổ bột vào hấp 7 phút.",
+        "Xào tôm giã nhỏ đến khi khô tơi, đỏ đẹp.",
+        "Rắc tôm chấy, tóp mỡ, mỡ hành lên bánh và chan nước mắm."
+      ],
+      "tags": ["Huế", "ăn vặt"],
+      "image": null
+    },
+    {
+      "id": "banh-canh-ca-loc",
+      "name": "Bánh canh cá lóc",
+      "nameEn": "Snakehead fish thick noodle soup",
+      "emoji": "🐠",
+      "region": "trung",
+      "category": "mon_nuoc",
+      "mealTimes": ["sang", "toi"],
+      "weather": ["lanh", "mat", "mua"],
+      "prepMinutes": 30,
+      "cookMinutes": 40,
+      "servings": 4,
+      "difficulty": 2,
+      "summary": "Sợi bánh canh bột gạo dai, nước dùng sánh nhẹ, thịt cá lóc ướp nghệ thơm.",
+      "ingredients": [
+        { "name": "Cá lóc", "amount": "1 con (~800 g)" },
+        { "name": "Bánh canh bột gạo", "amount": "700 g" },
+        { "name": "Hành tím, nghệ", "amount": "1 ít" },
+        { "name": "Hành lá, ngò", "amount": "1 bó" },
+        { "name": "Ớt, tiêu, nước mắm", "amount": "vừa đủ" }
+      ],
+      "steps": [
+        "Làm sạch cá, luộc chín, gỡ lấy thịt; giữ nước luộc lọc lại.",
+        "Ướp thịt cá với nghệ, nước mắm, tiêu rồi xào săn với hành tím.",
+        "Đun sôi nước dùng, thả bánh canh vào nấu đến khi sợi chín trong.",
+        "Múc ra tô, thêm thịt cá, hành ngò, tiêu và ớt."
+      ],
+      "tags": ["Quảng Trị", "Huế"],
+      "image": null
+    },
+    {
+      "id": "bun-cha-ca",
+      "name": "Bún chả cá",
+      "nameEn": "Fish cake noodle soup",
+      "emoji": "🍥",
+      "region": "trung",
+      "category": "mon_nuoc",
+      "mealTimes": ["sang", "trua"],
+      "weather": ["mat", "am", "nong"],
+      "prepMinutes": 30,
+      "cookMinutes": 60,
+      "servings": 4,
+      "difficulty": 2,
+      "summary": "Nước dùng ngọt thanh từ xương cá và bí đỏ, chả cá chiên dai giòn kiểu Đà Nẵng.",
+      "ingredients": [
+        { "name": "Chả cá", "amount": "500 g" },
+        { "name": "Xương cá hoặc xương heo", "amount": "700 g" },
+        { "name": "Bí đỏ", "amount": "300 g" },
+        { "name": "Cà chua, thơm (dứa)", "amount": "2 quả, 1/4 quả" },
+        { "name": "Bún tươi", "amount": "800 g" }
+      ],
+      "steps": [
+        "Ninh xương 45 phút, vớt bọt cho nước trong.",
+        "Cho bí đỏ, thơm, cà chua vào nấu mềm.",
+        "Thái chả cá miếng vừa, thả vào nồi, nêm vừa ăn.",
+        "Chan lên bún, thêm hành ngò, ớt sả."
+      ],
+      "tags": ["Đà Nẵng", "hải sản"],
+      "image": null
+    },
+    {
+      "id": "cao-lau",
+      "name": "Cao lầu",
+      "nameEn": "Hoi An pork noodles",
+      "emoji": "🏮",
+      "region": "trung",
+      "category": "mon_nuoc",
+      "mealTimes": ["trua", "toi"],
+      "weather": ["am", "nong"],
+      "prepMinutes": 60,
+      "cookMinutes": 45,
+      "servings": 4,
+      "difficulty": 3,
+      "summary": "Sợi mì dai vàng, thịt xá xíu, rau Trà Quế, tóp giòn và chút nước sốt đậm đà.",
+      "ingredients": [
+        { "name": "Sợi cao lầu (hoặc mì udon thay thế)", "amount": "600 g" },
+        { "name": "Thịt nạc vai", "amount": "500 g" },
+        { "name": "Ngũ vị hương, tỏi, nước tương", "amount": "vừa đủ" },
+        { "name": "Rau sống, giá", "amount": "1 rổ" },
+        { "name": "Bánh đa chiên giòn", "amount": "vài miếng" }
+      ],
+      "steps": [
+        "Ướp thịt với tỏi, ngũ vị hương, nước tương, đường trong 1 tiếng.",
+        "Chiên sơ thịt rồi rim với nước ướp và chút nước đến khi thấm, giữ lại nước sốt.",
+        "Trụng sợi, lót rau sống dưới tô rồi cho sợi lên.",
+        "Xếp thịt thái lát, rưới nước sốt, thêm bánh đa giòn."
+      ],
+      "tags": ["Hội An"],
+      "image": null
+    },
+    {
+      "id": "com-tam-suon",
+      "name": "Cơm tấm sườn nướng",
+      "nameEn": "Broken rice with grilled pork chop",
+      "emoji": "🍖",
+      "region": "nam",
+      "category": "com",
+      "mealTimes": ["sang", "trua", "toi"],
+      "weather": ["mat", "am", "nong"],
+      "prepMinutes": 40,
+      "cookMinutes": 30,
+      "servings": 4,
+      "difficulty": 2,
+      "summary": "Sườn cốt lết nướng mật ong thơm khói, cơm tấm, bì, chả trứng và mỡ hành.",
+      "ingredients": [
+        { "name": "Sườn cốt lết", "amount": "4 miếng" },
+        { "name": "Gạo tấm", "amount": "400 g" },
+        { "name": "Sả, tỏi, hành tím", "amount": "1 ít" },
+        { "name": "Mật ong, nước mắm, sữa đặc", "amount": "vừa đủ" },
+        { "name": "Dưa leo, đồ chua", "amount": "1 ít" },
+        { "name": "Hành lá (mỡ hành)", "amount": "1 bó" }
+      ],
+      "steps": [
+        "Dần mỏng sườn, ướp với sả tỏi băm, nước mắm, mật ong, chút sữa đặc ít nhất 1 tiếng.",
+        "Nấu cơm tấm với lượng nước ít hơn cơm thường một chút.",
+        "Nướng sườn trên than hoặc lò 200°C, quét nước ướp đến khi xém cạnh.",
+        "Bày cơm, sườn, dưa leo, đồ chua, rưới mỡ hành và nước mắm chua ngọt."
+      ],
+      "tags": ["Sài Gòn", "nướng"],
+      "image": null
+    },
+    {
+      "id": "hu-tieu-nam-vang",
+      "name": "Hủ tiếu Nam Vang",
+      "nameEn": "Phnom Penh-style rice noodle soup",
+      "emoji": "🍤",
+      "region": "nam",
+      "category": "mon_nuoc",
+      "mealTimes": ["sang", "toi"],
+      "weather": ["mat", "am", "mua"],
+      "prepMinutes": 30,
+      "cookMinutes": 120,
+      "servings": 4,
+      "difficulty": 2,
+      "summary": "Nước dùng ngọt thanh từ xương và mực khô, đầy đủ tôm, thịt bằm, gan, trứng cút.",
+      "ingredients": [
+        { "name": "Xương ống heo", "amount": "1 kg" },
+        { "name": "Mực khô, tôm khô", "amount": "1 con, 30 g" },
+        { "name": "Hủ tiếu dai", "amount": "600 g" },
+        { "name": "Tôm tươi, thịt bằm, gan heo", "amount": "mỗi loại 200 g" },
+        { "name": "Trứng cút", "amount": "8 quả" },
+        { "name": "Hẹ, cần tàu, tỏi phi", "amount": "vừa đủ" }
+      ],
+      "steps": [
+        "Ninh xương với củ cải trắng, mực khô nướng và tôm khô trong 2 tiếng.",
+        "Luộc tôm, gan, trứng cút; xào thịt bằm với tỏi.",
+        "Trụng hủ tiếu, xếp các topping lên trên.",
+        "Chan nước dùng, rắc hẹ, cần tàu, tỏi phi."
+      ],
+      "tags": ["Sài Gòn"],
+      "image": null
+    },
+    {
+      "id": "canh-chua-ca-loc",
+      "name": "Canh chua cá lóc",
+      "nameEn": "Sweet and sour fish soup",
+      "emoji": "🍅",
+      "region": "nam",
+      "category": "canh",
+      "mealTimes": ["trua", "toi"],
+      "weather": ["nong", "am"],
+      "prepMinutes": 20,
+      "cookMinutes": 20,
+      "servings": 4,
+      "difficulty": 1,
+      "summary": "Vị chua ngọt từ me và thơm, bạc hà, giá, đậu bắp, ngò om — mát lành ngày nắng.",
+      "ingredients": [
+        { "name": "Cá lóc", "amount": "600 g" },
+        { "name": "Me chua", "amount": "50 g" },
+        { "name": "Thơm (dứa), cà chua", "amount": "1/4 quả, 2 quả" },
+        { "name": "Bạc hà, đậu bắp, giá", "amount": "mỗi loại 1 ít" },
+        { "name": "Ngò om, ngò gai, tỏi phi", "amount": "vừa đủ" }
+      ],
+      "steps": [
+        "Dầm me với nước nóng, lọc lấy nước chua.",
+        "Đun sôi 1,5 lít nước với nước me, thơm, cà chua; nêm đường, nước mắm.",
+        "Thả cá vào nấu chín khoảng 7 phút.",
+        "Cho bạc hà, đậu bắp, giá vào, tắt bếp; thêm ngò om, tỏi phi."
+      ],
+      "tags": ["giải nhiệt", "miền Tây"],
+      "image": null
+    },
+    {
+      "id": "ca-kho-to",
+      "name": "Cá kho tộ",
+      "nameEn": "Caramelized fish in clay pot",
+      "emoji": "🏺",
+      "region": "nam",
+      "category": "mon_man",
+      "mealTimes": ["trua", "toi"],
+      "weather": ["mat", "am", "mua"],
+      "prepMinutes": 15,
+      "cookMinutes": 45,
+      "servings": 4,
+      "difficulty": 2,
+      "summary": "Cá basa hoặc cá lóc kho tộ đất, nước màu óng ánh, tiêu cay nồng — ăn cùng canh chua là chuẩn vị.",
+      "ingredients": [
+        { "name": "Cá basa hoặc cá lóc", "amount": "600 g" },
+        { "name": "Nước màu (nước hàng)", "amount": "2 thìa" },
+        { "name": "Nước mắm, đường", "amount": "vừa đủ" },
+        { "name": "Hành tím, tỏi, ớt", "amount": "1 ít" },
+        { "name": "Tiêu xay, hành lá", "amount": "1 ít" },
+        { "name": "Nước dừa tươi", "amount": "200 ml" }
+      ],
+      "steps": [
+        "Ướp cá với nước màu, nước mắm, đường, hành tỏi băm 20 phút.",
+        "Xếp cá vào tộ, đổ nước dừa xâm xấp.",
+        "Kho lửa vừa đến khi sôi, hạ nhỏ lửa kho 30 phút đến khi nước sệt.",
+        "Rắc tiêu, hành lá, ớt; giữ tộ nóng khi dọn ra."
+      ],
+      "tags": ["cơm nhà", "miền Tây"],
+      "image": null
+    },
+    {
+      "id": "banh-xeo",
+      "name": "Bánh xèo",
+      "nameEn": "Crispy Vietnamese pancake",
+      "emoji": "🥞",
+      "region": "nam",
+      "category": "an_vat",
+      "mealTimes": ["chieu", "toi"],
+      "weather": ["mua", "mat", "am"],
+      "prepMinutes": 30,
+      "cookMinutes": 40,
+      "servings": 4,
+      "difficulty": 2,
+      "summary": "Vỏ bánh vàng giòn nước cốt dừa, nhân tôm thịt giá, cuốn rau cải chấm nước mắm.",
+      "ingredients": [
+        { "name": "Bột bánh xèo (bột gạo + nghệ)", "amount": "400 g" },
+        { "name": "Nước cốt dừa", "amount": "200 ml" },
+        { "name": "Tôm, thịt ba chỉ", "amount": "mỗi loại 250 g" },
+        { "name": "Giá đỗ", "amount": "300 g" },
+        { "name": "Rau cải, rau thơm", "amount": "1 rổ" }
+      ],
+      "steps": [
+        "Pha bột với nước cốt dừa, nước và hành lá, để nghỉ 30 phút.",
+        "Xào sơ tôm thịt cho săn.",
+        "Láng bột mỏng vào chảo nóng có dầu, cho tôm thịt, giá, đậy nắp 2 phút.",
+        "Mở nắp cho bánh giòn, gấp đôi; cuốn với rau, chấm nước mắm chua ngọt."
+      ],
+      "tags": ["ngày mưa", "ăn chơi"],
+      "image": null
+    },
+    {
+      "id": "goi-cuon",
+      "name": "Gỏi cuốn",
+      "nameEn": "Fresh spring rolls",
+      "emoji": "🥗",
+      "region": "nam",
+      "category": "an_vat",
+      "mealTimes": ["trua", "chieu"],
+      "weather": ["nong", "am"],
+      "prepMinutes": 30,
+      "cookMinutes": 15,
+      "servings": 4,
+      "difficulty": 1,
+      "summary": "Bánh tráng cuốn tôm, thịt luộc, bún và rau sống, chấm tương đậu phộng — tươi mát, ít dầu mỡ.",
+      "ingredients": [
+        { "name": "Bánh tráng", "amount": "20 lá" },
+        { "name": "Tôm", "amount": "300 g" },
+        { "name": "Thịt ba chỉ luộc", "amount": "250 g" },
+        { "name": "Bún", "amount": "300 g" },
+        { "name": "Xà lách, hẹ, rau thơm", "amount": "1 rổ" },
+        { "name": "Tương đen, bơ đậu phộng", "amount": "vừa đủ" }
+      ],
+      "steps": [
+        "Luộc tôm, bóc vỏ, chẻ đôi; luộc thịt, thái mỏng.",
+        "Nhúng nhanh bánh tráng qua nước.",
+        "Xếp rau, bún, thịt, tôm rồi cuộn chặt, gài một cọng hẹ.",
+        "Pha nước chấm: tương đen, bơ đậu phộng, chút nước, tỏi phi, đậu phộng rang."
+      ],
+      "tags": ["healthy", "không dầu"],
+      "image": null
+    },
+    {
+      "id": "lau-mam",
+      "name": "Lẩu mắm",
+      "nameEn": "Fermented fish hotpot",
+      "emoji": "🫕",
+      "region": "nam",
+      "category": "mon_nuoc",
+      "mealTimes": ["toi"],
+      "weather": ["mua", "mat", "lanh"],
+      "prepMinutes": 45,
+      "cookMinutes": 60,
+      "servings": 6,
+      "difficulty": 3,
+      "summary": "Đặc sản miền Tây với mắm cá linh, cá sặc, nấu cùng cá, tôm, mực và rổ rau đồng phong phú.",
+      "ingredients": [
+        { "name": "Mắm cá linh, cá sặc", "amount": "300 g" },
+        { "name": "Xương heo", "amount": "700 g" },
+        { "name": "Cá, tôm, mực, thịt ba chỉ", "amount": "1,5 kg tổng" },
+        { "name": "Sả, tỏi, ớt", "amount": "1 ít" },
+        { "name": "Cà tím", "amount": "2 quả" },
+        { "name": "Rau đồng (điên điển, bông súng, rau muống)", "amount": "2 rổ" },
+        { "name": "Bún", "amount": "1 kg" }
+      ],
+      "steps": [
+        "Ninh xương lấy nước dùng.",
+        "Nấu mắm với ít nước cho rã, lọc bỏ xương, cho vào nồi nước dùng.",
+        "Phi sả tỏi ớt thơm cho vào nồi, thêm cà tím, nêm vừa ăn.",
+        "Dọn lẩu trên bếp, nhúng hải sản và rau, ăn cùng bún."
+      ],
+      "tags": ["miền Tây", "sum họp", "ngày mưa"],
+      "image": null
+    },
+    {
+      "id": "bo-kho",
+      "name": "Bò kho",
+      "nameEn": "Vietnamese beef stew",
+      "emoji": "🥖",
+      "region": "nam",
+      "category": "mon_nuoc",
+      "mealTimes": ["sang", "toi"],
+      "weather": ["lanh", "mat", "mua"],
+      "prepMinutes": 30,
+      "cookMinutes": 120,
+      "servings": 5,
+      "difficulty": 2,
+      "summary": "Bò nạm gân hầm mềm với sả, hồi, nước dừa, màu đỏ hạt điều — ăn với bánh mì hay hủ tiếu.",
+      "ingredients": [
+        { "name": "Nạm, gân bò", "amount": "1 kg" },
+        { "name": "Cà rốt", "amount": "2 củ" },
+        { "name": "Sả, gừng, hồi, quế", "amount": "1 ít" },
+        { "name": "Dầu điều", "amount": "2 thìa" },
+        { "name": "Nước dừa", "amount": "1 trái" },
+        { "name": "Bánh mì", "amount": "5 ổ" }
+      ],
+      "steps": [
+        "Ướp bò với sả băm, bột bò kho, nước mắm, đường 1 tiếng.",
+        "Xào săn bò với dầu điều cho lên màu.",
+        "Đổ nước dừa và nước, thêm sả cây, hồi, quế, hầm nhỏ lửa 1,5 tiếng.",
+        "Thêm cà rốt nấu mềm, nêm lại; ăn với bánh mì, rau quế."
+      ],
+      "tags": ["Sài Gòn", "ngày lạnh"],
+      "image": null
+    },
+    {
+      "id": "canh-kho-qua",
+      "name": "Canh khổ qua nhồi thịt",
+      "nameEn": "Stuffed bitter melon soup",
+      "emoji": "🥒",
+      "region": "nam",
+      "category": "canh",
+      "mealTimes": ["trua", "toi"],
+      "weather": ["nong", "am"],
+      "prepMinutes": 25,
+      "cookMinutes": 30,
+      "servings": 4,
+      "difficulty": 1,
+      "summary": "Khổ qua thanh nhiệt nhồi thịt mộc nhĩ, nước canh trong ngọt — món quen thuộc ngày nóng và dịp Tết.",
+      "ingredients": [
+        { "name": "Khổ qua (mướp đắng)", "amount": "3 trái" },
+        { "name": "Thịt nạc xay", "amount": "300 g" },
+        { "name": "Mộc nhĩ, miến", "amount": "1 ít" },
+        { "name": "Hành lá, tiêu, nước mắm", "amount": "vừa đủ" }
+      ],
+      "steps": [
+        "Bổ dọc khổ qua một đường, bỏ ruột; ngâm nước muối giảm đắng.",
+        "Trộn thịt với mộc nhĩ, miến, hành, tiêu, nước mắm; nhồi chặt vào khổ qua.",
+        "Đun sôi nước, thả khổ qua, nấu lửa nhỏ 25 phút đến khi mềm.",
+        "Nêm lại, rắc hành ngò."
+      ],
+      "tags": ["thanh nhiệt"],
+      "image": null
+    },
+    {
+      "id": "banh-canh-cua",
+      "name": "Bánh canh cua",
+      "nameEn": "Crab thick noodle soup",
+      "emoji": "🦞",
+      "region": "nam",
+      "category": "mon_nuoc",
+      "mealTimes": ["sang", "toi"],
+      "weather": ["mat", "mua", "lanh"],
+      "prepMinutes": 40,
+      "cookMinutes": 60,
+      "servings": 4,
+      "difficulty": 2,
+      "summary": "Nước dùng sánh màu cam từ gạch cua, sợi bánh canh bột lọc dai, chả cua và tôm.",
+      "ingredients": [
+        { "name": "Cua biển", "amount": "2 con" },
+        { "name": "Bánh canh bột lọc", "amount": "600 g" },
+        { "name": "Tôm, chả cua", "amount": "mỗi loại 200 g" },
+        { "name": "Xương heo", "amount": "600 g" },
+        { "name": "Bột năng, dầu điều", "amount": "1 ít" }
+      ],
+      "steps": [
+        "Hấp cua, gỡ thịt và gạch; ninh xương với vỏ cua 45 phút.",
+        "Xào thịt cua với hành tím, dầu điều.",
+        "Cho bánh canh vào nồi, thêm tôm, chả; tạo sánh nhẹ bằng bột năng.",
+        "Múc ra tô, rắc thịt cua, hành ngò, tiêu."
+      ],
+      "tags": ["hải sản"],
+      "image": null
+    },
+    {
+      "id": "thit-kho-trung",
+      "name": "Thịt kho trứng",
+      "nameEn": "Braised pork with eggs",
+      "emoji": "🥚",
+      "region": "toan_quoc",
+      "category": "mon_man",
+      "mealTimes": ["trua", "toi"],
+      "weather": ["lanh", "mat", "am", "mua"],
+      "prepMinutes": 15,
+      "cookMinutes": 90,
+      "servings": 4,
+      "difficulty": 1,
+      "summary": "Thịt ba chỉ kho nước dừa mềm rục, trứng thấm màu cánh gián — ăn mãi không chán.",
+      "ingredients": [
+        { "name": "Thịt ba chỉ", "amount": "700 g" },
+        { "name": "Trứng vịt hoặc trứng gà", "amount": "6 quả" },
+        { "name": "Nước dừa", "amount": "500 ml" },
+        { "name": "Nước mắm, đường, hành tím", "amount": "vừa đủ" }
+      ],
+      "steps": [
+        "Cắt thịt miếng vuông, ướp nước mắm, đường, hành tím 30 phút.",
+        "Luộc trứng, bóc vỏ.",
+        "Thắng đường lấy màu, cho thịt vào đảo săn, thêm nước dừa.",
+        "Kho nhỏ lửa 1 tiếng, thêm trứng kho thêm 20 phút đến khi nước sánh."
+      ],
+      "tags": ["cơm nhà", "Tết"],
+      "image": null
+    },
+    {
+      "id": "rau-muong-xao-toi",
+      "name": "Rau muống xào tỏi",
+      "nameEn": "Stir-fried morning glory with garlic",
+      "emoji": "🌿",
+      "region": "toan_quoc",
+      "category": "xao",
+      "mealTimes": ["trua", "toi"],
+      "weather": ["lanh", "mat", "am", "nong"],
+      "prepMinutes": 10,
+      "cookMinutes": 5,
+      "servings": 3,
+      "difficulty": 1,
+      "summary": "Rau xanh giòn, tỏi phi thơm — món rau quốc dân xong trong 15 phút.",
+      "ingredients": [
+        { "name": "Rau muống", "amount": "1 bó lớn" },
+        { "name": "Tỏi", "amount": "1 củ" },
+        { "name": "Dầu ăn, nước mắm", "amount": "vừa đủ" }
+      ],
+      "steps": [
+        "Nhặt rau, rửa sạch, để ráo.",
+        "Chần rau qua nước sôi 30 giây, vớt ra ngâm nước lạnh để giữ màu xanh.",
+        "Phi thơm tỏi, cho rau vào xào lửa lớn 2 phút.",
+        "Nêm nước mắm, đảo đều, tắt bếp."
+      ],
+      "tags": ["nhanh", "chay được"],
+      "image": null
+    },
+    {
+      "id": "canh-bi-do",
+      "name": "Canh bí đỏ thịt bằm",
+      "nameEn": "Pumpkin soup with minced pork",
+      "emoji": "🎃",
+      "region": "toan_quoc",
+      "category": "canh",
+      "mealTimes": ["trua", "toi"],
+      "weather": ["mat", "lanh", "am"],
+      "prepMinutes": 15,
+      "cookMinutes": 20,
+      "servings": 4,
+      "difficulty": 1,
+      "summary": "Bí đỏ bùi ngọt, nước canh sánh nhẹ — dễ nấu, hợp cả nhà, tốt cho trẻ nhỏ.",
+      "ingredients": [
+        { "name": "Bí đỏ", "amount": "500 g" },
+        { "name": "Thịt nạc bằm", "amount": "200 g" },
+        { "name": "Hành lá, ngò", "amount": "1 ít" },
+        { "name": "Nước mắm, tiêu", "amount": "vừa đủ" }
+      ],
+      "steps": [
+        "Gọt bí, cắt miếng vừa ăn.",
+        "Xào sơ thịt bằm với hành tím.",
+        "Thêm 1,2 lít nước, đun sôi rồi cho bí vào nấu 15 phút.",
+        "Nêm vừa, rắc hành ngò, tiêu."
+      ],
+      "tags": ["trẻ em", "nhanh"],
+      "image": null
+    },
+    {
+      "id": "ga-luoc-la-chanh",
+      "name": "Gà luộc lá chanh",
+      "nameEn": "Boiled chicken with lime leaves",
+      "emoji": "🐔",
+      "region": "toan_quoc",
+      "category": "mon_man",
+      "mealTimes": ["trua", "toi"],
+      "weather": ["lanh", "mat", "am"],
+      "prepMinutes": 15,
+      "cookMinutes": 40,
+      "servings": 4,
+      "difficulty": 1,
+      "summary": "Gà ta da vàng óng, chấm muối tiêu chanh, thơm lá chanh thái chỉ — mâm cơm truyền thống.",
+      "ingredients": [
+        { "name": "Gà ta", "amount": "1 con (~1,5 kg)" },
+        { "name": "Gừng, hành khô", "amount": "1 ít" },
+        { "name": "Lá chanh", "amount": "10 lá" },
+        { "name": "Muối, tiêu, chanh", "amount": "vừa đủ" }
+      ],
+      "steps": [
+        "Làm sạch gà, xát muối gừng khử mùi.",
+        "Cho gà vào nồi nước lạnh cùng gừng, hành nướng; đun sôi rồi hạ lửa nhỏ 25 phút.",
+        "Tắt bếp ngâm thêm 10 phút, vớt ra ngâm nước đá cho da giòn.",
+        "Chặt miếng, rắc lá chanh thái chỉ, chấm muối tiêu chanh. Nước luộc nấu cháo hoặc canh."
+      ],
+      "tags": ["cúng giỗ", "cơm nhà"],
+      "image": null
+    },
+    {
+      "id": "dau-sot-ca-chua",
+      "name": "Đậu phụ sốt cà chua",
+      "nameEn": "Tofu in tomato sauce",
+      "emoji": "🧈",
+      "region": "toan_quoc",
+      "category": "chay",
+      "mealTimes": ["trua", "toi"],
+      "weather": ["lanh", "mat", "am", "nong"],
+      "prepMinutes": 10,
+      "cookMinutes": 15,
+      "servings": 3,
+      "difficulty": 1,
+      "summary": "Đậu rán vàng, sốt cà chua chua ngọt — rẻ, nhanh, chay được, cực đưa cơm.",
+      "ingredients": [
+        { "name": "Đậu phụ", "amount": "4 bìa" },
+        { "name": "Cà chua chín", "amount": "3 quả" },
+        { "name": "Hành lá", "amount": "3 cây" },
+        { "name": "Nước mắm (hoặc nước tương nếu ăn chay)", "amount": "vừa đủ" }
+      ],
+      "steps": [
+        "Cắt đậu miếng vừa, rán vàng các mặt.",
+        "Phi hành, xào cà chua đến khi nhừ, thêm chút nước.",
+        "Cho đậu vào rim 5 phút cho thấm, nêm vừa.",
+        "Rắc hành lá và tiêu."
+      ],
+      "tags": ["chay", "tiết kiệm", "nhanh"],
+      "image": null
+    },
+    {
+      "id": "canh-rau-ngot",
+      "name": "Canh rau ngót thịt bằm",
+      "nameEn": "Sweet leaf soup with pork",
+      "emoji": "🍃",
+      "region": "toan_quoc",
+      "category": "canh",
+      "mealTimes": ["trua", "toi"],
+      "weather": ["am", "nong", "mat"],
+      "prepMinutes": 15,
+      "cookMinutes": 10,
+      "servings": 4,
+      "difficulty": 1,
+      "summary": "Nước canh ngọt mát, rau ngót vò nát mềm — món canh 10 phút cho ngày bận rộn.",
+      "ingredients": [
+        { "name": "Rau ngót", "amount": "1 bó lớn" },
+        { "name": "Thịt nạc bằm", "amount": "150 g" },
+        { "name": "Hành tím", "amount": "2 củ" },
+        { "name": "Nước mắm", "amount": "vừa đủ" }
+      ],
+      "steps": [
+        "Tuốt lá rau ngót, rửa sạch, vò nhẹ cho dập.",
+        "Xào thịt bằm với hành tím cho săn.",
+        "Đổ nước, đun sôi, cho rau ngót vào nấu 3 phút.",
+        "Nêm nước mắm, tắt bếp."
+      ],
+      "tags": ["nhanh", "giải nhiệt"],
+      "image": null
+    },
+    {
+      "id": "chao-ga",
+      "name": "Cháo gà",
+      "nameEn": "Chicken rice porridge",
+      "emoji": "🥄",
+      "region": "toan_quoc",
+      "category": "mon_nuoc",
+      "mealTimes": ["sang", "toi"],
+      "weather": ["lanh", "mat", "mua"],
+      "prepMinutes": 15,
+      "cookMinutes": 60,
+      "servings": 4,
+      "difficulty": 1,
+      "summary": "Cháo nóng sánh mịn nấu từ nước luộc gà, thịt gà xé, gừng, hành — ấm lòng ngày mưa lạnh.",
+      "ingredients": [
+        { "name": "Gà", "amount": "1/2 con" },
+        { "name": "Gạo tẻ + chút gạo nếp", "amount": "1 chén" },
+        { "name": "Gừng, hành lá, rau răm", "amount": "1 ít" },
+        { "name": "Hành phi, tiêu", "amount": "vừa đủ" }
+      ],
+      "steps": [
+        "Luộc gà với gừng, vớt ra xé thịt; giữ nước luộc.",
+        "Rang sơ gạo cho thơm, nấu với nước luộc gà lửa nhỏ 45 phút, khuấy thường xuyên.",
+        "Khi cháo nhừ, nêm vừa ăn.",
+        "Múc ra bát, thêm gà xé, gừng thái chỉ, hành phi, rau răm, tiêu."
+      ],
+      "tags": ["người ốm", "ngày mưa"],
+      "image": null
+    },
+    {
+      "id": "nom-ga-bap-cai",
+      "name": "Gỏi gà bắp cải",
+      "nameEn": "Chicken cabbage salad",
+      "emoji": "🥙",
+      "region": "toan_quoc",
+      "category": "an_vat",
+      "mealTimes": ["trua", "chieu", "toi"],
+      "weather": ["nong", "am"],
+      "prepMinutes": 25,
+      "cookMinutes": 30,
+      "servings": 4,
+      "difficulty": 1,
+      "summary": "Bắp cải giòn, gà xé, rau răm, hành phi, trộn nước mắm chua ngọt — thanh mát, ít calo.",
+      "ingredients": [
+        { "name": "Ức hoặc đùi gà", "amount": "400 g" },
+        { "name": "Bắp cải", "amount": "1/2 cây" },
+        { "name": "Cà rốt, hành tây", "amount": "1 củ mỗi loại" },
+        { "name": "Rau răm", "amount": "1 bó" },
+        { "name": "Chanh, tỏi, ớt, đường, nước mắm", "amount": "vừa đủ" },
+        { "name": "Đậu phộng rang, hành phi", "amount": "1 ít" }
+      ],
+      "steps": [
+        "Luộc gà chín, xé sợi.",
+        "Thái mỏng bắp cải, cà rốt, hành tây; ngâm nước đá cho giòn, để ráo.",
+        "Pha nước trộn: 2 nước mắm, 2 đường, 2 chanh, tỏi ớt băm.",
+        "Trộn đều tất cả, rắc đậu phộng, hành phi trước khi ăn."
+      ],
+      "tags": ["healthy", "giải nhiệt"],
+      "image": null
+    },
+    {
+      "id": "canh-mong-toi-muop",
+      "name": "Canh mướp mồng tơi",
+      "nameEn": "Luffa & malabar spinach soup",
+      "emoji": "🥦",
+      "region": "toan_quoc",
+      "category": "chay",
+      "mealTimes": ["trua", "toi"],
+      "weather": ["nong"],
+      "prepMinutes": 10,
+      "cookMinutes": 10,
+      "servings": 4,
+      "difficulty": 1,
+      "summary": "Canh rau thuần chay nhẹ nhàng, nhớt mát — 'thuốc' giải nhiệt mùa hè.",
+      "ingredients": [
+        { "name": "Mướp hương", "amount": "1 quả" },
+        { "name": "Rau mồng tơi", "amount": "1 bó" },
+        { "name": "Muối, hạt nêm chay", "amount": "vừa đủ" },
+        { "name": "Tôm khô (nếu không ăn chay)", "amount": "1 ít" }
+      ],
+      "steps": [
+        "Gọt mướp, cắt miếng; nhặt mồng tơi.",
+        "Đun sôi nước (có thể phi tôm khô để ngọt nước).",
+        "Cho mướp vào trước, sau 2 phút thêm mồng tơi.",
+        "Nêm vừa ăn, tắt bếp ngay để rau xanh."
+      ],
+      "tags": ["chay", "giải nhiệt", "nhanh"],
+      "image": null
+    },
+    {
+      "id": "che-dau-xanh",
+      "name": "Chè đậu xanh nước cốt dừa",
+      "nameEn": "Mung bean sweet soup with coconut",
+      "emoji": "🍧",
+      "region": "toan_quoc",
+      "category": "trang_mieng",
+      "mealTimes": ["chieu"],
+      "weather": ["nong", "am"],
+      "prepMinutes": 120,
+      "cookMinutes": 30,
+      "servings": 6,
+      "difficulty": 1,
+      "summary": "Đậu xanh bùi, nước cốt dừa béo, thêm đá lạnh — giải khát buổi chiều nóng.",
+      "ingredients": [
+        { "name": "Đậu xanh bỏ vỏ", "amount": "200 g" },
+        { "name": "Đường phèn", "amount": "120 g" },
+        { "name": "Nước cốt dừa", "amount": "200 ml" },
+        { "name": "Bột năng, lá dứa", "amount": "1 ít" }
+      ],
+      "steps": [
+        "Ngâm đậu xanh 2 tiếng, nấu với lá dứa đến khi mềm.",
+        "Thêm đường phèn, khuấy tan.",
+        "Đun nước cốt dừa với chút muối, bột năng cho sánh nhẹ.",
+        "Múc chè ra ly, rưới nước cốt dừa, thêm đá."
+      ],
+      "tags": ["giải khát", "chay"],
+      "image": null
+    },
+    {
+      "id": "che-bap",
+      "name": "Chè bắp",
+      "nameEn": "Sweet corn pudding",
+      "emoji": "🌽",
+      "region": "trung",
+      "category": "trang_mieng",
+      "mealTimes": ["chieu"],
+      "weather": ["mat", "am", "nong"],
+      "prepMinutes": 15,
+      "cookMinutes": 30,
+      "servings": 4,
+      "difficulty": 1,
+      "summary": "Bắp nếp ngọt dẻo nấu cùng bột báng, rưới nước cốt dừa — ăn nóng hay lạnh đều ngon.",
+      "ingredients": [
+        { "name": "Bắp nếp", "amount": "4 trái" },
+        { "name": "Bột báng", "amount": "50 g" },
+        { "name": "Đường", "amount": "100 g" },
+        { "name": "Nước cốt dừa", "amount": "200 ml" }
+      ],
+      "steps": [
+        "Bào hạt bắp, giữ lõi nấu lấy nước ngọt.",
+        "Cho hạt bắp vào nước lõi nấu chín, thêm bột báng.",
+        "Thêm đường, khuấy đến khi bột báng trong.",
+        "Múc ra chén, rưới nước cốt dừa."
+      ],
+      "tags": ["Hội An", "ăn vặt"],
+      "image": null
+    },
+    {
+      "id": "lau-ga-la-e",
+      "name": "Lẩu gà lá é",
+      "nameEn": "Chicken hotpot with hairy basil",
+      "emoji": "🍃",
+      "region": "trung",
+      "category": "mon_nuoc",
+      "mealTimes": ["toi"],
+      "weather": ["lanh", "mat", "mua"],
+      "prepMinutes": 30,
+      "cookMinutes": 45,
+      "servings": 5,
+      "difficulty": 2,
+      "summary": "Đặc sản Đà Lạt – Phú Yên: gà ta nấu lá é thơm cay the, măng chua, ăn cùng bún.",
+      "ingredients": [
+        { "name": "Gà ta", "amount": "1 con" },
+        { "name": "Lá é", "amount": "2 bó" },
+        { "name": "Măng chua", "amount": "200 g" },
+        { "name": "Sả, ớt, gừng", "amount": "1 ít" },
+        { "name": "Nấm, bún", "amount": "vừa đủ" }
+      ],
+      "steps": [
+        "Chặt gà miếng vừa, ướp sả, gừng, muối 20 phút.",
+        "Xào săn gà, thêm nước, đun sôi rồi hạ lửa 25 phút.",
+        "Thêm măng chua, ớt, nêm chua cay vừa miệng.",
+        "Dọn lên bếp lẩu, thả lá é khi ăn để giữ mùi thơm."
+      ],
+      "tags": ["Đà Lạt", "ngày lạnh"],
+      "image": null
+    }
+  ]
+}

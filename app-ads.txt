@@ -1,0 +1,2 @@
+# Thay pub-XXXXXXXXXXXXXXXX bằng Publisher ID AdMob thật (AdMob → Settings → Account information), rồi bỏ dấu # ở dòng dưới.
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
