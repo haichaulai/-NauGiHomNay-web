@@ -6,6 +6,7 @@ Repo công khai, xuất bản bằng GitHub Pages tại **https://haichaulai.git
 |---|---|
 | `index.html` | Trang giới thiệu app |
 | `privacy.html` | Chính sách quyền riêng tư (dùng cho App Store Connect) |
+| `support.html` | Trang hỗ trợ Việt + Anh (URL hỗ trợ trong App Store Connect; bản tiếng Anh ở `#en`) |
 | `app-ads.txt` | Xác minh AdMob — **lưu ý:** AdMob chỉ đọc file ở gốc tên miền (`https://haichaulai.github.io/app-ads.txt`), nên khi có Publisher ID thật cần đặt file này vào repo `haichaulai.github.io` |
 | `data/recipes.json` | **Nguồn dữ liệu món** — app tải từ `https://haichaulai.github.io/-NauGiHomNay-web/data/recipes.json` |
 
