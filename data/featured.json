@@ -1,0 +1,208 @@
+{
+  "_help": "Ô nổi bật đầu màn Khám phá. App hiện bộ ĐẦU TIÊN còn trong thời gian hiển thị (start/end dạng yyyy-MM-dd, hoặc months 1-12). layout: tetRegions | list. decor (trang trí quán khi nấu): none | tet | summer | winter | midAutumn. Món: recipeIds và/hoặc tags; tabs để chia thẻ. Sửa file thì tăng version.",
+  "collections": [
+    {
+      "decor": "tet",
+      "emoji": "🧧",
+      "end": "2027-02-28",
+      "id": "tet-2027",
+      "layout": "tetRegions",
+      "start": "2026-12-15",
+      "subtitle": {
+        "de": "Klebrige Reisbällchen, geschmortes Schweinefleisch, Essiggurken... nach Region",
+        "en": "Sticky rice cakes, braised pork, pickles… by region",
+        "es": "Pasteles de arroz pegajosos, cerdo guisado, encurtidos... por región",
+        "fr": "Pains de riz collants, porc braisé, cornichons… par région",
+        "id": "Kue beras lengket, babi rebus, acar… berdasarkan wilayah",
+        "ja": "地域別のベタベタおもち、豚肉の煮込み料理、漬物…",
+        "ko": "끈적한 떡, 돼지고기불고기, 김치… 지역별",
+        "th": "ขนมข้าวเหนียว หมูตุ๋น แซลมอนดิล… ตามภูมิภาค",
+        "vi": "Bánh chưng, bánh tét, thịt kho, dưa món… theo từng miền",
+        "zh-Hans": "粘米糕、炖猪肉、腌菜……按地区分类",
+        "zh-Hant": "黏米糕、燉豬肉、醃漬菜……按地區分類"
+      },
+      "tint": "#E53935",
+      "title": {
+        "de": "Tết-Festessen der drei Regionen",
+        "en": "Tết feasts of the three regions",
+        "es": "Banquetes de Tết de las tres regiones",
+        "fr": "Repas du Têt des trois régions",
+        "id": "Hidangan Tết tiga wilayah",
+        "ja": "3つの地方のテト料理",
+        "ko": "세 지역의 뗏 명절 상차림",
+        "th": "สำรับเทศกาลเต๊ดสามภาค",
+        "vi": "Mâm cỗ Tết ba miền",
+        "zh-Hans": "三大地区的春节宴席",
+        "zh-Hant": "三大地區的春節宴席"
+      }
+    },
+    {
+      "decor": "midAutumn",
+      "emoji": "🏮",
+      "end": "2027-09-16",
+      "id": "trung-thu-2027",
+      "intro": {
+        "en": "The Mid-Autumn full moon: snacks for the kids and dishes for the whole family.",
+        "vi": "Rằm tháng Tám: món ăn vặt cho trẻ con, món sum họp cho cả nhà."
+      },
+      "layout": "list",
+      "start": "2027-09-01",
+      "subtitle": {
+        "en": "Dishes to share under the full moon",
+        "vi": "Món quây quần cả nhà dưới trăng rằm"
+      },
+      "tags": [
+        "sum họp",
+        "trẻ em",
+        "ăn vặt"
+      ],
+      "tint": "#F9A825",
+      "title": {
+        "en": "Mid-Autumn get-together",
+        "vi": "Trung thu sum vầy"
+      }
+    },
+    {
+      "decor": "summer",
+      "emoji": "🍉",
+      "id": "mua-he",
+      "layout": "list",
+      "months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "subtitle": {
+        "en": "Cooling soups, salads, sweet soups and drinks",
+        "vi": "Canh mát, gỏi, chè, nước uống ngày nóng"
+      },
+      "tabs": [
+        {
+          "intro": {
+            "en": "Light, refreshing dishes for hot days.",
+            "vi": "Món thanh mát cho bữa cơm ngày nắng."
+          },
+          "tags": [
+            "giải nhiệt",
+            "thanh nhiệt",
+            "thanh đạm"
+          ],
+          "title": {
+            "en": "Cooling",
+            "vi": "Giải nhiệt"
+          }
+        },
+        {
+          "intro": {
+            "en": "Sweet soups and cold drinks.",
+            "vi": "Chè và đồ uống mát lạnh."
+          },
+          "tags": [
+            "giải khát"
+          ],
+          "title": {
+            "en": "Drinks",
+            "vi": "Giải khát"
+          }
+        }
+      ],
+      "tint": "#1E88E5",
+      "title": {
+        "en": "Cool-down summer dishes",
+        "vi": "Món giải nhiệt mùa hè"
+      }
+    },
+    {
+      "decor": "winter",
+      "emoji": "🧣",
+      "id": "mua-dong",
+      "intro": {
+        "en": "Cold drizzle outside: cook something piping hot for the family.",
+        "vi": "Trời lạnh, mưa phùn: nấu món nóng hổi cho cả nhà."
+      },
+      "layout": "list",
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "subtitle": {
+        "en": "Hotpots, porridge and hot soups for chilly, rainy days",
+        "vi": "Lẩu, cháo, canh nóng cho ngày rét và mưa"
+      },
+      "tags": [
+        "ngày lạnh",
+        "mùa đông",
+        "ngày mưa"
+      ],
+      "tint": "#5C6BC0",
+      "title": {
+        "en": "Warm dishes for cold days",
+        "vi": "Món nóng ngày lạnh"
+      }
+    },
+    {
+      "decor": "none",
+      "emoji": "🗺️",
+      "id": "dac-san",
+      "layout": "list",
+      "subtitle": {
+        "en": "Hanoi, Huế, Saigon, the Mekong Delta…",
+        "vi": "Hà Nội, Huế, Sài Gòn, miền Tây…"
+      },
+      "tabs": [
+        {
+          "tags": [
+            "Hà Nội",
+            "Hải Phòng"
+          ],
+          "title": {
+            "en": "Hanoi",
+            "vi": "Hà Nội"
+          }
+        },
+        {
+          "tags": [
+            "Huế",
+            "Đà Nẵng",
+            "Hội An",
+            "Quảng Nam"
+          ],
+          "title": {
+            "en": "Huế",
+            "vi": "Huế"
+          }
+        },
+        {
+          "tags": [
+            "Sài Gòn",
+            "Vũng Tàu"
+          ],
+          "title": {
+            "en": "Saigon",
+            "vi": "Sài Gòn"
+          }
+        },
+        {
+          "tags": [
+            "miền Tây",
+            "Phú Quốc"
+          ],
+          "title": {
+            "en": "Mekong",
+            "vi": "Miền Tây"
+          }
+        }
+      ],
+      "tint": "#43A047",
+      "title": {
+        "en": "Regional specialties",
+        "vi": "Đặc sản ba miền"
+      }
+    }
+  ],
+  "version": 1
+}
