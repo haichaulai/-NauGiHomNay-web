@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "updatedAt": "2026-12-17",
+  "version": 6,
+  "updatedAt": "2026-12-18",
   "recipes": [
     {
       "id": "pho-bo",
@@ -274,7 +274,6 @@
         "thanh đạm",
         "Hà Nội"
       ],
-      "image": null,
       "en": {
         "summary": "A delicate noodle soup with shredded chicken, egg ribbons, pork roll and a crystal-clear broth.",
         "ingredients": [
@@ -309,6 +308,12 @@
           "Season the broth and bring it back to a boil so it stays clear.",
           "Arrange noodles, chicken, egg, pork roll and mushrooms in bowls, ladle in broth and add scallions and herbs."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/bun-thang.jpg",
+        "license": "CC BY 2.0",
+        "author": "HungryHuy",
+        "source": "https://commons.wikimedia.org/wiki/File:Bun_Thang_-_Vietnamese_egg_and_pork_soup_with_shrimp_paste.jpg"
       }
     },
     {
@@ -746,7 +751,6 @@
         "món sáng",
         "chay được"
       ],
-      "image": null,
       "en": {
         "summary": "Turmeric sticky rice topped with shaved mung bean, crispy fried shallots and scallion oil.",
         "ingredients": [
@@ -777,6 +781,12 @@
           "Steam the rice for about 30 minutes, fluffing halfway and drizzling a little fat.",
           "Scoop the rice, shave thin slices of mung bean over it, and top with scallion oil and fried shallots."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/xoi-xeo.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Viethavvh",
+        "source": "https://commons.wikimedia.org/wiki/File:X%C3%B4i_x%C3%A9o.jpg"
       }
     },
     {
@@ -2597,7 +2607,6 @@
       "tags": [
         "hải sản"
       ],
-      "image": null,
       "en": {
         "summary": "An orange, silky crab-roe broth with chewy tapioca noodles, crab cakes and shrimp.",
         "ingredients": [
@@ -2628,6 +2637,12 @@
           "Add the noodles, shrimp and crab cakes to the pot; thicken lightly with tapioca starch.",
           "Ladle into bowls and top with crab meat, scallions, cilantro and pepper."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/banh-canh-cua.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "VinhNguyen.1257",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_canh_cua_(Vietnamese_thick_noodle_with_crab_soup).jpg"
       }
     },
     {
@@ -2761,7 +2776,6 @@
         "nhanh",
         "chay được"
       ],
-      "image": null,
       "en": {
         "summary": "Crisp greens and fragrant fried garlic — the nation's favorite vegetable dish, done in 15 minutes.",
         "ingredients": [
@@ -2784,6 +2798,12 @@
           "Fry the garlic until fragrant, add the greens and stir-fry over high heat for 2 minutes.",
           "Season with fish sauce, toss and turn off the heat."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/rau-muong-xao-toi.jpg",
+        "license": "CC0",
+        "author": "Andy Li",
+        "source": "https://commons.wikimedia.org/wiki/File:Morning_Glory_-_Pho_2025-07-25.jpg"
       }
     },
     {
@@ -3151,7 +3171,6 @@
         "người ốm",
         "ngày mưa"
       ],
-      "image": null,
       "en": {
         "summary": "Silky hot congee cooked in chicken broth with shredded chicken, ginger and scallions — comforting on cold rainy days.",
         "ingredients": [
@@ -3178,6 +3197,12 @@
           "When the congee is creamy, season to taste.",
           "Ladle into bowls and top with chicken, ginger strips, fried shallots, herbs and pepper."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/chao-ga.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A1o_g%C3%A0_x%C3%A9_phay_%E1%BB%9F_P3_%C4%90%C3%B4ng_H%C3%A0_n%C4%83m_2018.jpg"
       }
     },
     {
@@ -3475,7 +3500,6 @@
         "Hội An",
         "ăn vặt"
       ],
-      "image": null,
       "en": {
         "summary": "Sweet sticky corn pudding with tapioca pearls and coconut milk — delicious hot or cold.",
         "ingredients": [
@@ -3502,6 +3526,12 @@
           "Add sugar and stir until the pearls turn clear.",
           "Ladle into bowls and drizzle with coconut milk."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/che-bap.jpg",
+        "license": "CC BY-SA 3.0",
+        "author": "Zxcvasdfqwer888",
+        "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A8_B%E1%BA%AFp.jpg"
       }
     },
     {
@@ -3852,7 +3882,6 @@
         "món sáng",
         "Hà Nội"
       ],
-      "image": null,
       "en": {
         "summary": "Crispy fried eel, chewy glass noodles and a sweet pork-bone broth with fried shallots. A warming winter breakfast.",
         "ingredients": [
@@ -3888,6 +3917,12 @@
           "Soak the glass noodles for 10 minutes, then blanch quickly with the sprouts.",
           "Top the noodles with fried and stir-fried eel, ladle in broth and add herbs and scallions."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/mien-luon.jpg",
+        "license": "CC BY-SA 3.0",
+        "author": "vi:User:Rungbachduong",
+        "source": "https://commons.wikimedia.org/wiki/File:Mien_luon_Hang_Dieu.JPG"
       }
     },
     {
@@ -4221,7 +4256,6 @@
         "món sáng",
         "Hà Nội"
       ],
-      "image": null,
       "en": {
         "summary": "Springy pork-and-mushroom meatballs and tender spare ribs in a clear broth. A beloved Hanoi breakfast.",
         "ingredients": [
@@ -4253,6 +4287,12 @@
           "Season with fish sauce and salt.",
           "Blanch the noodles, add meatballs and ribs, sprinkle herbs and ladle in broth."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/bun-moc.jpg",
+        "license": "CC BY 2.0",
+        "author": "SauceSupreme",
+        "source": "https://commons.wikimedia.org/wiki/File:Bun_Moc_Ha_Noi.jpg"
       }
     },
     {
@@ -4789,7 +4829,6 @@
         "tiết kiệm",
         "trẻ em"
       ],
-      "image": null,
       "en": {
         "summary": "Mildly sour tomatoes, cloud-like egg ribbons and scallions. The quickest soup for a hurried meal.",
         "ingredients": [
@@ -4816,6 +4855,12 @@
           "Beat the eggs and pour them in a thin stream, stirring gently.",
           "Turn off the heat and sprinkle scallions."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/canh-trung-ca-chua.jpg",
+        "license": "CC BY 3.0",
+        "author": "Nguyen Thi Quynh Tram",
+        "source": "https://commons.wikimedia.org/wiki/File:Canh_ca_chua_trung.png"
       }
     },
     {
@@ -4944,7 +4989,12 @@
         "giải nhiệt",
         "trẻ em"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/canh-bi-dao-tom.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:B%E1%BB%AFa_c%C6%A1m_nh%C3%A0_Mheo,_ng19th1n2020_(n%E1%BB%93i_canh_b%C3%AD_%C4%91ao).jpg"
+      },
       "en": {
         "summary": "Translucent winter melon with sweet pounded shrimp and fragrant cilantro. A cooling soup.",
         "ingredients": [
@@ -5104,7 +5154,6 @@
         "cơm nhà",
         "đưa cơm"
       ],
-      "image": null,
       "en": {
         "summary": "Pork belly fried until the edges are caramelized and crisp, glazed with fish sauce and shallots. Irresistible with rice.",
         "ingredients": [
@@ -5131,6 +5180,12 @@
           "Pour off some fat and fry the shallots until fragrant.",
           "Add fish sauce and sugar and toss until glossy and dry, about 5 minutes; sprinkle pepper."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/thit-rang-chay-canh.jpg",
+        "license": "CC BY-SA 3.0",
+        "author": "Buileducanh (thảo luận)",
+        "source": "https://commons.wikimedia.org/wiki/File:Thit_rang_chay_canh.jpg"
       }
     },
     {
@@ -5352,7 +5407,6 @@
         "Huế",
         "ngày mưa"
       ],
-      "image": null,
       "en": {
         "summary": "Crispy Hue pancakes filled with shrimp, pork and sprouts, dipped in a liver-peanut sauce.",
         "ingredients": [
@@ -5384,6 +5438,12 @@
           "Fold in half and fry until crisp and golden.",
           "Wrap with herbs and dip in the sauce."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/banh-khoai.jpg",
+        "license": "CC BY-SA 3.0",
+        "author": "Aterux at Vietnamese Wikipedia",
+        "source": "https://commons.wikimedia.org/wiki/File:Banh_khoai.JPG"
       }
     },
     {
@@ -5716,7 +5776,6 @@
         "Đà Nẵng",
         "đậm đà"
       ],
-      "image": null,
       "en": {
         "summary": "Rice noodles, boiled pork, pork rolls and herbs tossed in pineapple-spiked fermented anchovy sauce. Bold Da Nang flavor.",
         "ingredients": [
@@ -5751,6 +5810,12 @@
           "Slice the pork rolls; prepare herbs and shredded papaya.",
           "Arrange noodles, herbs, pork and rolls, drizzle with sauce and add roasted peanuts."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/bun-mam-nem.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Beelerb",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_m%E1%BA%AFm_th%E1%BB%8Bt_heo_lu%E1%BB%99c_%E1%BB%9F_%C4%90%C3%A0_N%E1%BA%B5ng.jpg"
       }
     },
     {
@@ -5806,7 +5871,6 @@
         "Huế",
         "nướng"
       ],
-      "image": null,
       "en": {
         "summary": "Pounded pork wrapped around lemongrass sticks and grilled until fragrant, rolled in rice paper with a peanut-liver sauce.",
         "ingredients": [
@@ -5837,6 +5901,12 @@
           "Grill over charcoal or in a 200°C oven for about 15 minutes, turning evenly.",
           "Roll in rice paper with herbs and dip in liver-peanut sauce."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/nem-lui.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:L%E1%BB%85_h%E1%BB%99i_%E1%BA%A9m_th%E1%BB%B1c_C%E1%BB%ADa_Vi%E1%BB%87t_th4n2023_%C4%91%E1%BA%B7c_s%E1%BA%A3n_nem_l%E1%BB%A5i_n%C6%B0%E1%BB%9Bng_Nha_Trang_(1).jpg"
       }
     },
     {
@@ -5892,7 +5962,6 @@
         "Nha Trang",
         "Phan Rang"
       ],
-      "image": null,
       "en": {
         "summary": "Mini rice cakes baked in clay molds, crisp on the bottom and soft on top, with quail egg or seafood, dipped in braised-fish sauce.",
         "ingredients": [
@@ -5923,6 +5992,12 @@
           "Add a quail egg or shrimp and squid, cover for 3 minutes until set.",
           "Drizzle scallion oil and serve with dipping sauce and shredded green mango."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/banh-can.jpg",
+        "license": "CC0",
+        "author": "Saigon Time",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_c%C4%83n_in_phan_rang,_vietnam.jpg"
       }
     },
     {
@@ -6053,7 +6128,6 @@
         "Phú Quốc",
         "hải sản"
       ],
-      "image": null,
       "en": {
         "summary": "Fresh herring cured in lime, tossed with grated coconut, onion and herbs, rolled in rice paper with peanut sauce.",
         "ingredients": [
@@ -6084,6 +6158,12 @@
           "Simmer crushed peanuts, bean paste, garlic and chili for 5 minutes for the sauce.",
           "Roll the fish with herbs in rice paper and dip in the sauce."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/goi-ca-trich.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "OlBoes",
+        "source": "https://commons.wikimedia.org/wiki/File:G%E1%BB%8Fi_C%C3%A1_Tr%C3%ADch.jpg"
       }
     },
     {
@@ -6409,7 +6489,6 @@
         "nhanh",
         "trẻ em"
       ],
-      "image": null,
       "en": {
         "summary": "Fluffy fried rice with Chinese sausage, shrimp, egg, peas and carrot. The best way to use leftover rice.",
         "ingredients": [
@@ -6444,6 +6523,12 @@
           "Beat the eggs and fry the rice with them over high heat for 5 minutes until separate.",
           "Mix everything together, season with soy sauce and sprinkle scallions."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/com-chien-duong-chau.jpg",
+        "license": "CC0",
+        "author": "Andy Li",
+        "source": "https://commons.wikimedia.org/wiki/File:%E6%8F%9A%E5%B7%9E%E7%82%92%E9%A3%AF_-_%E5%9F%BA%E9%9A%86%E8%8C%B6%E9%A4%90%E5%BB%B3.jpg"
       }
     },
     {
@@ -7311,7 +7396,6 @@
         "miền Tây",
         "đậm đà"
       ],
-      "image": null,
       "en": {
         "summary": "A broth bursting with fermented fish, served with roast pork, shrimp, squid, eggplant and a basket of greens. The soul of the Mekong Delta.",
         "ingredients": [
@@ -7346,6 +7430,12 @@
           "Fry minced lemongrass and garlic, add to the pot with the eggplant; season.",
           "Blanch the shrimp and squid, slice the roast pork; ladle broth over noodles and serve with greens."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/bun-mam.jpg",
+        "license": "CC BY-SA 2.0",
+        "author": "Alpha",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_M%E1%BA%AFm_S%C3%B3c_Tr%C4%83ng.jpg"
       }
     },
     {
@@ -7397,7 +7487,6 @@
         "miền Tây",
         "cơm nhà"
       ],
-      "image": null,
       "en": {
         "summary": "Grated purple yam cooked into a thick, velvety soup with shrimp and fresh herbs. A creamy southern home soup.",
         "ingredients": [
@@ -7424,6 +7513,12 @@
           "When boiling, stir in the yam and cook 10 minutes until thick.",
           "Season with fish sauce and add the herbs and pepper."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/canh-khoai-mo.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "OlBoes",
+        "source": "https://commons.wikimedia.org/wiki/File:Canh_Khoai_M%E1%BB%A1.jpg"
       }
     },
     {
@@ -7479,7 +7574,6 @@
         "Sài Gòn",
         "ăn vặt"
       ],
-      "image": null,
       "en": {
         "summary": "Rice cake cubes fried crisp with egg, served with pickled papaya and a sweet-sour soy sauce. Saigon's after-school snack.",
         "ingredients": [
@@ -7510,6 +7604,12 @@
           "Crack in the eggs, toss so they coat the cubes and fry 3 minutes more; add scallions.",
           "Serve with pickled papaya and soy sauce mixed with vinegar, sugar and chili."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/bot-chien.jpg",
+        "license": "CC BY-SA 3.0",
+        "author": "Memberofc1",
+        "source": "https://commons.wikimedia.org/wiki/File:Botchien_in_Vietnam.jpg"
       }
     },
     {
@@ -7808,7 +7908,6 @@
         "nhanh",
         "cơm nhà"
       ],
-      "image": null,
       "en": {
         "summary": "Tender beef quickly stir-fried with sweet onion, tomato and celery. A 10-minute stir-fry.",
         "ingredients": [
@@ -7835,6 +7934,12 @@
           "Stir-fry the onion, tomato and celery for 2 minutes.",
           "Return the beef, toss quickly, season and turn off the heat."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/bo-xao-hanh-tay.jpg",
+        "license": "CC0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:Cafe_UK_ng2th10n2022_(B%C3%B2_x%C3%A0o_h%C3%A0nh_t%C3%A2y)_(5).jpg"
       }
     },
     {
@@ -8036,7 +8141,12 @@
         "chay",
         "healthy"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/cai-thia-xao-nam.jpg",
+        "license": "CC0",
+        "author": "Daderot",
+        "source": "https://commons.wikimedia.org/wiki/File:Bok_choy,_trumpet_mushroom,_and_a_little_ginger_-_Massachusetts.jpg"
+      },
       "en": {
         "summary": "Crisp bok choy with shiitake mushrooms in a light oyster sauce glaze. Vegetarian with vegetarian oyster sauce.",
         "ingredients": [
@@ -8115,7 +8225,12 @@
         "cơm nhà",
         "trẻ em"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/ca-sot-ca-chua.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Peachyeung316",
+        "source": "https://commons.wikimedia.org/wiki/File:Baked_Fish_with_Tomato_Sauce_with_Lemon_Slices.jpg"
+      },
       "en": {
         "summary": "Fish fried golden then simmered in a sweet-sour tomato sauce with scallions. Loved by kids and adults alike.",
         "ingredients": [
@@ -8272,7 +8387,12 @@
       "tags": [
         "nhanh"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/mi-xao-bo.jpg",
+        "license": "CC BY 2.0",
+        "author": "Guilhem Vellut from Paris, France",
+        "source": "https://commons.wikimedia.org/wiki/File:Stir-fried_noodles_with_beef_@_Rice_%26_Noodle_@_Montparnasse_@_Paris_(33010651180).jpg"
+      },
       "en": {
         "summary": "Egg noodles stir-fried with beef, choy sum and carrot in an oyster sauce glaze.",
         "ingredients": [
@@ -8584,7 +8704,6 @@
         "miền Tây",
         "nướng"
       ],
-      "image": null,
       "en": {
         "summary": "Whole snakehead fish roasted until the skin is charred and the flesh smoky and sweet, rolled in rice paper with herbs and tamarind sauce.",
         "ingredients": [
@@ -8611,6 +8730,12 @@
           "Scrape off the burnt scales and pick the white flesh.",
           "Roll the fish with rice paper, noodles and herbs, and dip in tamarind sauce."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/ca-loc-nuong-trui.jpg",
+        "license": "CC BY-SA 3.0",
+        "author": "Memberofc1",
+        "source": "https://commons.wikimedia.org/wiki/File:C%C3%A1_l%C3%B3c_n%C6%B0%E1%BB%9Bng_trui.JPG"
       }
     },
     {
@@ -9197,7 +9322,12 @@
         "chay",
         "trẻ em"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/che-ba-mau.jpg",
+        "license": "CC BY 4.0",
+        "author": "BeauGiles",
+        "source": "https://commons.wikimedia.org/wiki/File:Vietnamese_Rainbow_drink.jpg"
+      },
       "en": {
         "summary": "Soft red beans, smooth mung bean, pandan jelly, topped with coconut cream and shaved ice. A cool summer treat.",
         "ingredients": [
@@ -9359,7 +9489,12 @@
         "chay được",
         "healthy"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/dau-que-xao-toi.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "FASTILY",
+        "source": "https://commons.wikimedia.org/wiki/File:Sauteed_Garlic_Green_Beans_1_2017-02-22.jpg"
+      },
       "en": {
         "summary": "Crisp green beans with golden fried garlic. A quick vegetable side for busy days.",
         "ingredients": [
@@ -9806,7 +9941,6 @@
         "giải nhiệt",
         "nhanh"
       ],
-      "image": null,
       "en": {
         "summary": "Rice noodles tossed with lemongrass beef, fresh herbs, roasted peanuts, fried shallots and sweet-sour fish sauce. A famous Hanoi noodle salad.",
         "ingredients": [
@@ -9841,6 +9975,12 @@
           "Fry the shallots until crisp. Stir-fry the beef over very high heat for 1–2 minutes, just until cooked.",
           "Put greens and sprouts in bowls, add noodles and beef, top with crushed peanuts and fried shallots, pour over the dressing and toss."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/bun-bo-nam-bo.jpg",
+        "license": "CC0",
+        "author": "01x07x2022000",
+        "source": "https://commons.wikimedia.org/wiki/File:Bun_Bo_Nam_Bo_20230106_111344.jpg"
       }
     },
     {
@@ -10637,7 +10777,6 @@
         "Tết miền Bắc",
         "chay"
       ],
-      "image": null,
       "en": {
         "summary": "Crunchy, mildly sour shallots served with sticky rice cake and rich pork to cut the fat. \"Fatty pork, pickled shallots, red couplets\" means Tết.",
         "ingredients": [
@@ -10731,7 +10870,6 @@
         "Tết miền Trung",
         "miền Tây"
       ],
-      "image": null,
       "en": {
         "summary": "A cylindrical cake in banana leaves: sticky rice enriched with coconut milk, filled with mung bean and pork. The Tết cake of the South and Center.",
         "ingredients": [
@@ -10767,6 +10905,12 @@
           "Roll into a log, fold the ends and tie tightly and evenly with string.",
           "Boil fully submerged for 6–8 hours, topping up with boiling water. Hang to drain. Slice with a string to serve."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/banh-tet.jpg",
+        "license": "Public Domain",
+        "author": "vi:User:Lưu Ly",
+        "source": "https://commons.wikimedia.org/wiki/File:Tet_Banh.jpg"
       }
     },
     {
@@ -10918,7 +11062,6 @@
         "Tết miền Nam",
         "chay được"
       ],
-      "image": null,
       "en": {
         "summary": "Daikon, carrot, green papaya and kohlrabi sun-dried then steeped in sweetened fish sauce, crunchy and savory-sweet. Served with braised pork and sticky rice cake at Tết.",
         "ingredients": [
@@ -10954,6 +11097,12 @@
           "Mix the vegetables with julienned garlic, chili and ginger, pack into a jar and pour in the fish sauce to cover.",
           "Seal; ready in 3–4 days. Keep refrigerated so it stays crunchy."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/dua-mon.jpg",
+        "license": "Public Domain",
+        "author": "Phương Huy (thảo luận)",
+        "source": "https://commons.wikimedia.org/wiki/File:D%C6%B0a_m%C3%B3n_C%C3%B4ng_%C4%90o%C3%A0n_Qu%E1%BA%A3ng_Tr%E1%BB%8B,_T%E1%BA%BFt_2018_(2).jpg"
       }
     },
     {
@@ -11099,7 +11248,6 @@
         "trẻ em",
         "chay"
       ],
-      "image": null,
       "en": {
         "summary": "Snow-white, sweet and chewy coconut strips, sometimes tinted with pandan or gac. A familiar treat on Tết candy trays across all three regions.",
         "ingredients": [
@@ -11127,6 +11275,12 @@
           "Cook over medium heat, stirring constantly, until the syrup thickens; lower the heat and keep stirring until the sugar crystallizes white around the strips.",
           "Spread on a tray to dry completely and store in an airtight jar."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/mut-dua.jpg",
+        "license": "Public Domain",
+        "author": "Phương Huy (thảo luận)",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%E1%BB%91p_m%E1%BB%A9t_d%E1%BB%ABa_T%E1%BA%BFt_2018_nh%C3%A0_c%E1%BA%ADu_C%E1%BA%A3m_(3).jpg"
       }
     },
     {
@@ -11186,7 +11340,6 @@
         "Hà Nội",
         "món sáng"
       ],
-      "image": null,
       "en": {
         "summary": "Crispy fried snakehead or climbing perch in a lightly sour tomato broth, served with rice noodles, Chinese celery and dill.",
         "ingredients": [
@@ -11221,6 +11374,12 @@
           "Fry shallots, sauté the tomatoes until soft, add 2 liters of water, bring to a boil, add the vinegar and season with fish sauce.",
           "Put noodles in bowls, top with fish, celery and dill, and ladle the hot broth over."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/bun-ca-ha-noi.jpg",
+        "license": "CC BY 2.0",
+        "author": "Ron Diggity",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_C%C3%A1_H%C3%A0_N%E1%BB%99i.jpg"
       }
     },
     {
@@ -11620,7 +11779,6 @@
         "Hà Nội",
         "món sáng"
       ],
-      "image": null,
       "en": {
         "summary": "Rice-flour batter cooked in pork stock and wrapped in banana leaves around a pork and wood-ear filling, soft and comforting for breakfast.",
         "ingredients": [
@@ -11651,6 +11809,12 @@
           "Fold banana leaves into cones, add batter, filling and more batter, fold into pyramids and tie.",
           "Steam for 30–40 minutes and eat hot with pork sausage and chili sauce."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/banh-gio.jpg",
+        "license": "CC BY-SA 2.0",
+        "author": "Thang Nguyen from Nottingham, United Kingdom",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_gi%C3%B2.jpg"
       }
     },
     {
@@ -11879,7 +12043,6 @@
         "dân dã",
         "Hà Nội"
       ],
-      "image": null,
       "en": {
         "summary": "Apple snails, green banana and fried tofu stewed with turmeric, fermented rice, shrimp paste and betel leaves: a rich northern winter dish.",
         "ingredients": [
@@ -11910,6 +12073,12 @@
           "Add the banana, tofu, water to cover, fermented rice and a little shrimp paste, and simmer for 30 minutes.",
           "Season, stir in shredded betel and perilla leaves, and turn off the heat."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/oc-nau-chuoi-dau.jpg",
+        "license": "CC BY-SA 2.0",
+        "author": "Thang Nguyen from Nottingham, United Kingdom",
+        "source": "https://commons.wikimedia.org/wiki/File:Chu%E1%BB%91i_%E1%BB%91c_%C4%91%E1%BA%ADu.jpg"
       }
     },
     {
@@ -12575,7 +12744,6 @@
         "đặc sản",
         "giải nhiệt"
       ],
-      "image": null,
       "en": {
         "summary": "Thinly sliced boiled pork rolled in rice paper with wild herbs and cucumber, dipped in fermented anchovy sauce: a Đà Nẵng specialty.",
         "ingredients": [
@@ -12606,6 +12774,12 @@
           "Wash the herbs and slice the cucumber and green banana.",
           "Roll the pork, noodles and herbs in rice paper and dip in the sauce."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/banh-trang-cuon-thit-heo.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Lê Huỳnh Bộ",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_tr%C3%A1ng_cu%E1%BB%91n_th%E1%BB%8Bt_heo_(18521).jpg"
       }
     },
     {
@@ -12754,7 +12928,6 @@
         "món sáng",
         "hải sản"
       ],
-      "image": null,
       "en": {
         "summary": "Stir-fried baby clams over noodles with herbs, banana blossom, peanuts and crispy pork fat, with a splash of clam broth and Huế shrimp paste.",
         "ingredients": [
@@ -12785,6 +12958,12 @@
           "Put noodles, herbs and banana blossom in bowls, top with clams, peanuts and cracklings.",
           "Add a little hot clam broth and shrimp paste and mix before eating."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/bun-hen.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_h%E1%BA%BFn_Mai_X%C3%A1_n%C4%83m_2017_(2).jpg"
       }
     },
     {
@@ -13181,7 +13360,6 @@
         "nướng",
         "đặc sản"
       ],
-      "image": null,
       "en": {
         "summary": "Springy pounded-pork skewers grilled over charcoal, rolled in rice paper with crispy rolls and herbs, dipped in a rich liver and bean sauce.",
         "ingredients": [
@@ -13212,6 +13390,12 @@
           "Blend the liver, soybeans and cooked sticky rice and simmer into a thick sauce.",
           "Roll the skewers in rice paper with herbs and cucumber and dip in the sauce."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/nem-nuong-nha-trang.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Letruongan1122",
+        "source": "https://commons.wikimedia.org/wiki/File:M%E1%BA%B9t_nem_n%C6%B0%E1%BB%9Bng_Nha_Trang.jpg"
       }
     },
     {
@@ -13619,7 +13803,6 @@
         "món sáng",
         "đặc sản"
       ],
-      "image": null,
       "en": {
         "summary": "Chewy rice noodles in a clear, sweet pork broth flavored with dried squid, topped with shrimp, pork, liver, quail eggs and garlic chives.",
         "ingredients": [
@@ -13650,6 +13833,12 @@
           "Blanch the noodles and bean sprouts and place in bowls.",
           "Top with the meats and eggs, ladle the broth over and sprinkle with chives and fried garlic."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/hu-tieu-my-tho.jpg",
+        "license": "CC0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:T%C3%B4_h%E1%BB%A7_ti%E1%BA%BFu_M%E1%BB%B9_Tho,_ng14th8n2022_(ch%C3%A9n_gan_th%C3%AAm)_(4).jpg"
       }
     },
     {
@@ -13793,7 +13982,6 @@
         "ăn vặt",
         "trẻ em"
       ],
-      "image": null,
       "en": {
         "summary": "Thin rice paper rolled around stir-fried jicama, Chinese sausage, omelet, dried shrimp and basil, dipped in hoisin peanut sauce.",
         "ingredients": [
@@ -13828,6 +14016,12 @@
           "Lay lettuce, jicama, sausage, egg, shrimp and basil on rice paper and roll tightly.",
           "Dip in hoisin mixed with peanut butter and sprinkle with crushed peanuts."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/bo-bia.jpg",
+        "license": "CC BY 2.0",
+        "author": "Susan",
+        "source": "https://commons.wikimedia.org/wiki/File:Bo_Bia_Jicama_Rolls.jpg"
       }
     },
     {
@@ -13887,7 +14081,6 @@
         "trẻ em",
         "chay"
       ],
-      "image": null,
       "en": {
         "summary": "A tapioca, coconut milk and pandan cake baked golden outside with a chewy green honeycomb crumb.",
         "ingredients": [
@@ -13922,6 +14115,12 @@
           "Sift in the tapioca and baking powder, mix smooth and rest 30 minutes.",
           "Heat the tin, pour in the batter and bake at 170°C for about 45 minutes until golden; cool completely before slicing."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/banh-bo-nuong.jpg",
+        "license": "CC BY-SA 3.0",
+        "author": "Memberofc1",
+        "source": "https://commons.wikimedia.org/wiki/File:Banh_bo_nuong.jpg"
       }
     },
     {
@@ -14405,7 +14604,6 @@
         "miền Tây",
         "đặc sản"
       ],
-      "image": null,
       "en": {
         "summary": "A Khmer-influenced broth of fermented fish paste and fingerroot, served with snakehead fish, shrimp, roast pork and fresh herbs.",
         "ingredients": [
@@ -14436,6 +14634,12 @@
           "Combine with the fish stock, add pounded fingerroot, boil and adjust with sugar.",
           "Put noodles in bowls with fish, shrimp and roast pork, ladle the broth over and serve with herbs."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/bun-nuoc-leo.jpg",
+        "license": "CC BY 4.0",
+        "author": "Ngohaison1201",
+        "source": "https://commons.wikimedia.org/wiki/File:Bun_nuoc_leo_SocTrang.jpg"
       }
     },
     {
@@ -14493,7 +14697,6 @@
         "dân dã",
         "đưa cơm"
       ],
-      "image": null,
       "en": {
         "summary": "A thick, peppery fish-sauce caramel with pork cracklings and dried shrimp, for dipping boiled okra, cabbage, carrot and bitter melon.",
         "ingredients": [
@@ -14524,6 +14727,12 @@
           "Add fish sauce, sugar and a little water, simmer until thick, then add the cracklings, pepper and chili.",
           "Boil the vegetables until just tender and dip them in the sauce with rice."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/kho-quet-rau-luoc.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Viethavvh",
+        "source": "https://commons.wikimedia.org/wiki/File:Kho_qu%E1%BA%B9t.jpg"
       }
     },
     {
@@ -14668,7 +14877,6 @@
         "trẻ em",
         "ngày lạnh"
       ],
-      "image": null,
       "en": {
         "summary": "Rice simmered soft in fish stock with flaked fish sautéed with shallots and dill, finished with pepper: comforting and easy to eat.",
         "ingredients": [
@@ -14699,6 +14907,12 @@
           "Fry the shallots and sauté the fish with fish sauce.",
           "Ladle into bowls and top with fish, dill, spring onions and pepper."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/chao-ca.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:Khe_Sanh_th%E1%BB%8B_tr%E1%BA%A5n,_th5n2023_(ch%C3%A1o_c%C3%A1)_(2).jpg"
       }
     },
     {
@@ -14760,7 +14974,6 @@
         "ngày lạnh",
         "hải sản"
       ],
-      "image": null,
       "en": {
         "summary": "A thick, hot soup with crab meat, egg ribbons, mushrooms and corn, finished with pepper and coriander: a favorite after-school snack.",
         "ingredients": [
@@ -14795,6 +15008,12 @@
           "Boil the stock, add the chicken, crab, mushrooms and corn, season and stir in tapioca slurry to thicken.",
           "Drizzle in beaten egg in a circle and stir gently into ribbons; serve with pepper and coriander."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/sup-cua.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_m%C3%ACnh_L%E1%BB%85_30th4n2023_(s%C3%BAp_cua_rong_bi%E1%BB%83n_c%C3%A0_r%E1%BB%91t)_(6).jpg"
       }
     },
     {
@@ -15266,7 +15485,6 @@
         "ngày lễ",
         "sum họp"
       ],
-      "image": null,
       "en": {
         "summary": "Glossy brown pastry around a mixed-nut or mung bean filling with salted egg yolk, homemade for the family's full-moon feast.",
         "ingredients": [
@@ -15301,6 +15519,12 @@
           "Wrap the dough around the filling, press into the mold and knock out onto a tray.",
           "Bake at 200°C for 10 minutes, cool, brush with egg yolk and bake 10–15 minutes more until golden brown."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/banh-nuong-trung-thu.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Viethavvh",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_n%C6%B0%E1%BB%9Bng_trung_thu_th%E1%BA%ADp_c%E1%BA%A9m_(2).jpg"
       }
     },
     {
