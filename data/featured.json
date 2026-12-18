@@ -52,6 +52,7 @@
         "vi": "Món quây quần cả nhà dưới trăng rằm"
       },
       "tags": [
+        "Trung thu",
         "sum họp",
         "trẻ em",
         "ăn vặt"
@@ -150,8 +151,8 @@
       "id": "dac-san",
       "layout": "list",
       "subtitle": {
-        "en": "Hanoi, Huế, Saigon, the Mekong Delta…",
-        "vi": "Hà Nội, Huế, Sài Gòn, miền Tây…"
+        "en": "Hanoi, central Vietnam, Saigon, the Mekong Delta…",
+        "vi": "Hà Nội, miền Trung, Sài Gòn, miền Tây…"
       },
       "tabs": [
         {
@@ -169,11 +170,14 @@
             "Huế",
             "Đà Nẵng",
             "Hội An",
-            "Quảng Nam"
+            "Quảng Nam",
+            "Quảng Bình",
+            "Nha Trang",
+            "Bình Định"
           ],
           "title": {
-            "en": "Huế",
-            "vi": "Huế"
+            "en": "Central",
+            "vi": "Miền Trung"
           }
         },
         {
@@ -204,5 +208,5 @@
       }
     }
   ],
-  "version": 1
+  "version": 2
 }
