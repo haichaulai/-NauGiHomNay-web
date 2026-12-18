@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "updatedAt": "2026-12-18",
   "recipes": [
     {
@@ -3267,7 +3267,12 @@
         "healthy",
         "giải nhiệt"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/nom-ga-bap-cai.jpg",
+        "license": "CC BY-SA 2.0",
+        "author": "stu_spivack",
+        "source": "https://www.flickr.com/photos/35034346243@N01/258178606"
+      },
       "en": {
         "summary": "Crunchy cabbage, shredded chicken, herbs and fried shallots in sweet-sour fish sauce — fresh and light.",
         "ingredients": [
@@ -4090,7 +4095,12 @@
         "Hà Nội",
         "không dầu"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/pho-cuon.jpg",
+        "license": "CC BY 2.0",
+        "author": "midorisyu",
+        "source": "https://www.flickr.com/photos/9802162@N03/2896973817"
+      },
       "en": {
         "summary": "Flat pho sheets rolled around garlicky stir-fried beef and herbs, dipped in sweet-sour fish sauce. Light and easy.",
         "ingredients": [
@@ -5253,7 +5263,12 @@
         "cuối tuần",
         "trẻ em"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/suon-xao-chua-ngot.jpg",
+        "license": "CC BY-SA 2.0",
+        "author": "avlxyz",
+        "source": "https://www.flickr.com/photos/10559879@N00/4956297285"
+      },
       "en": {
         "summary": "Spare ribs fried golden and tossed in a glossy sweet-sour tomato sauce. A weekend family dish.",
         "ingredients": [
@@ -5701,7 +5716,12 @@
         "Hội An",
         "Quảng Nam"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/com-ga-hoi-an.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Taikhuong04",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=169679527"
+      },
       "en": {
         "summary": "Turmeric rice cooked in chicken broth, shredded chicken tossed with onion and herbs, served with pickled papaya.",
         "ingredients": [
@@ -8011,7 +8031,12 @@
         "hải sản",
         "nhanh"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/muc-xao-chua-ngot.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=123366938"
+      },
       "en": {
         "summary": "Springy squid stir-fried with pineapple, cucumber, tomato and onion in a sweet-sour sauce.",
         "ingredients": [
@@ -8646,7 +8671,12 @@
         "món sáng",
         "nhanh"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/banh-mi-op-la.jpg",
+        "license": "CC BY 2.0",
+        "author": "David Jackmanson",
+        "source": "https://www.flickr.com/photos/58301516@N00/45675255101"
+      },
       "en": {
         "summary": "Sunny-side-up eggs in a sizzling pan with pâté and sausage, scooped up with hot crispy bread. A 10-minute breakfast.",
         "ingredients": [
@@ -9166,7 +9196,12 @@
         "cay",
         "đưa cơm"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/ga-xao-sa-ot.jpg",
+        "license": "CC BY-SA 2.0",
+        "author": "avlxyz",
+        "source": "https://www.flickr.com/photos/10559879@N00/4911796055"
+      },
       "en": {
         "summary": "Firm chicken soaked in lemongrass, chili and fish sauce, fiery and fragrant. With hot rice on a cool day, the pot is gone fast.",
         "ingredients": [
@@ -9257,7 +9292,12 @@
         "hải sản",
         "nhanh"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/canh-chua-tom.jpg",
+        "license": "CC BY-SA 2.0",
+        "author": "stu_spivack",
+        "source": "https://www.flickr.com/photos/35034346243@N01/172337178"
+      },
       "en": {
         "summary": "A broth soured with tamarind and sweetened by shrimp and pineapple, with crunchy taro stems and okra. Cooling on hot days.",
         "ingredients": [
@@ -11470,7 +11510,12 @@
         "Hà Nội",
         "nhanh"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/pho-xao.jpg",
+        "license": "CC BY-SA 3.0",
+        "author": "Codename5281",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=23216055"
+      },
       "en": {
         "summary": "Flat rice noodles tossed over high heat with tender beef, choy sum and onion, full of wok aroma and ready in 30 minutes.",
         "ingredients": [
@@ -12342,7 +12387,12 @@
         "Hà Nội",
         "ăn vặt"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/banh-tom-ho-tay.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=135575305"
+      },
       "en": {
         "summary": "Shredded sweet potato in batter topped with whole shrimp and fried until crisp, dipped in sweet-sour fish sauce with pickled papaya.",
         "ingredients": [
@@ -13308,7 +13358,12 @@
         "ngày lạnh",
         "đặc sản"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/chao-canh-quang-binh.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Nhân Quảng",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=98265030"
+      },
       "en": {
         "summary": "Hand-cut rice noodles cooked in a lightly thick snakehead fish broth fragrant with spring onions and pepper: a Quảng Bình breakfast.",
         "ingredients": [
@@ -15277,7 +15332,12 @@
         "đưa cơm",
         "cơm nhà"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/canh-ga-chien-nuoc-mam.jpg",
+        "license": "CC BY 2.0",
+        "author": "T.Tseng",
+        "source": "https://www.flickr.com/photos/68147320@N02/9928201663"
+      },
       "en": {
         "summary": "Crispy fried chicken wings glazed in a glossy garlic, sugar and fish sauce caramel: sweet, savory and a kids' favorite.",
         "ingredients": [
