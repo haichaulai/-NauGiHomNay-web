@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "updatedAt": "2026-12-18",
   "recipes": [
     {
@@ -837,7 +837,12 @@
         "mùa đông",
         "Tết miền Bắc"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/thit-dong.jpg",
+        "license": "CC BY-SA 2.0",
+        "author": "viviandnguyen_",
+        "source": "https://www.flickr.com/photos/11849171@N00/6749932811"
+      },
       "en": {
         "summary": "A northern Tet winter dish: pork hock, skin and mushrooms set in a clear jelly.",
         "ingredients": [
@@ -3681,7 +3686,12 @@
         "Hà Nội",
         "chua thanh"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/bun-oc.jpg",
+        "license": "CC0",
+        "author": "chuong nguyen",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_%E1%BB%91c_2.jpg"
+      },
       "en": {
         "summary": "A gently sour broth of fermented rice vinegar and tomato with chewy snails and fried tofu. A taste of Hanoi's Old Quarter.",
         "ingredients": [
@@ -3983,7 +3993,12 @@
         "Hải Phòng",
         "hải sản"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/banh-da-cua.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_%C4%91a_cua_H%E1%BA%A3i_Ph%C3%B2ng_(27.2_(1).jpg"
+      },
       "en": {
         "summary": "Chewy red rice noodles with rich crab broth, betel-leaf pork rolls and split water spinach. Hai Phong's pride.",
         "ingredients": [
@@ -6296,7 +6311,12 @@
         "Bình Định",
         "quà quê"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/banh-it-la-gai.jpg",
+        "license": "CC BY-SA 3.0",
+        "author": "Hungda",
+        "source": "https://commons.wikimedia.org/wiki/File:Banh_gai_Tu_Tru_-_a_Vietnamese_traditional_dumpling_(3).JPG"
+      },
       "en": {
         "summary": "Glossy black sticky cakes made with ramie leaf, filled with sweet mung bean and coconut, wrapped in banana leaf. A Binh Dinh specialty.",
         "ingredients": [
@@ -8790,7 +8810,12 @@
         "giải nhiệt",
         "ăn vặt"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/nom-hoa-chuoi.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Jicara Foodie Traveller",
+        "source": "https://commons.wikimedia.org/wiki/File:N%E1%BB%99m_hoa_chu%E1%BB%91i.png"
+      },
       "en": {
         "summary": "Thinly sliced banana blossom, crisp and slightly tannic, tossed with chicken or pig ear, herbs, peanuts and a sweet-sour dressing.",
         "ingredients": [
@@ -9666,7 +9691,12 @@
         "Sài Gòn",
         "cuối tuần"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/bo-ne.jpg",
+        "license": "Public domain",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%B2_b%C3%ADt_t%E1%BA%BFt_ki%E1%BB%83u_Vi%E1%BB%87t_Nam_(c%C3%B3_x%C3%BAc_x%C3%ADch)_%E1%BB%9F_B%C3%ACnh_H%C6%B0ng_H%C3%B2a_A_(4).jpg"
+      },
       "en": {
         "summary": "A sizzling cast-iron pan of tender beef, fried eggs, pâté and sausage, mopped up with crusty bread. A hearty Saigon breakfast.",
         "ingredients": [
@@ -10605,7 +10635,6 @@
         "Tết miền Bắc",
         "Hà Nội"
       ],
-      "image": null,
       "en": {
         "summary": "A square cake wrapped in dong leaves: green-tinted sticky rice around soft mung bean and rich pork belly. The heart of the northern Tết feast.",
         "ingredients": [
@@ -10642,6 +10671,12 @@
           "Pack the cakes in a large pot, cover with water and weigh them down. Boil for 10–12 hours, topping up with boiling water so they stay submerged.",
           "Remove, rinse in cold water and press under a weight for a few hours to firm up. Keep in a cool place and eat throughout Tết."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/banh-chung.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Atox03",
+        "source": "https://commons.wikimedia.org/wiki/File:Banh_chung,_Tet_VinaKUL_2013.jpg"
       }
     },
     {
@@ -14436,7 +14471,12 @@
         "Sài Gòn",
         "ăn vặt"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/banh-trang-tron.jpg",
+        "license": "CC BY-SA 3.0",
+        "author": "Memberofc1",
+        "source": "https://commons.wikimedia.org/wiki/File:Vietnamese_%22banh_trang_tron%22.JPG"
+      },
       "en": {
         "summary": "Shredded rice paper tossed with green mango, beef jerky, quail eggs, herbs, peanuts, chili oil and kumquat: a schoolyard favorite.",
         "ingredients": [
@@ -15580,7 +15620,12 @@
         "ngày lễ",
         "chay được"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/banh-deo.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Khương Việt Hà",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_d%E1%BA%BBo_3.jpg"
+      },
       "en": {
         "summary": "Soft white skin of roasted glutinous rice flour scented with pomelo flower water, around a mung bean filling, with no baking needed.",
         "ingredients": [
