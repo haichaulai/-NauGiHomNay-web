@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "updatedAt": "2026-12-18",
   "recipes": [
     {
@@ -2940,7 +2940,12 @@
         "Tết",
         "Tết miền Bắc"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/ga-luoc-la-chanh.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Baoothersks",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=128244535"
+      },
       "en": {
         "summary": "Golden-skinned free-range chicken with salt-pepper-lime dip and slivered lime leaves — a traditional family table.",
         "ingredients": [
@@ -4530,7 +4535,12 @@
         "ăn vặt",
         "giải nhiệt"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/nom-du-du-bo-kho.jpg",
+        "license": "CC BY 2.0",
+        "author": "tuey",
+        "source": "https://www.flickr.com/photos/21168473@N00/2319977815"
+      },
       "en": {
         "summary": "Crunchy green papaya, chewy spicy beef jerky, peanuts and herbs in a sweet-sour dressing. A Hoan Kiem street snack.",
         "ingredients": [
@@ -9021,7 +9031,12 @@
         "trẻ em",
         "ngày mưa"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/dau-phu-nhoi-thit.jpg",
+        "license": "CC BY 2.0",
+        "author": "HungryHuy",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=87521887"
+      },
       "en": {
         "summary": "Golden fried tofu stuffed with minced pork and wood ear mushrooms, simmered in a rich tomato sauce. Great with rice on rainy days, and kids love it.",
         "ingredients": [
@@ -10504,7 +10519,12 @@
         "hải sản",
         "nhanh"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/canh-ngao-chua.jpg",
+        "license": "CC BY-SA 2.0",
+        "author": "Joshua Rappeneker",
+        "source": "https://www.flickr.com/photos/41894167210@N01/247291621"
+      },
       "en": {
         "summary": "Sweet clams cooked with tomato and tamarind or dracontomelon, finished with dill. A light, cooling northern summer soup.",
         "ingredients": [
@@ -10586,7 +10606,12 @@
         "nhanh",
         "chay được"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/kho-qua-xao-trung.jpg",
+        "license": "CC BY-SA 2.0",
+        "author": "stu_spivack",
+        "source": "https://www.flickr.com/photos/35034346243@N01/2549167091"
+      },
       "en": {
         "summary": "Crisp, gently bitter melon with soft, rich egg. A cooling classic ready in 20 minutes.",
         "ingredients": [
@@ -10882,6 +10907,12 @@
           "Pack the shallots into a clean jar, pour in the brine to cover and weigh them down so they don't float.",
           "Seal and keep in a cool place for 5–7 days until ivory, sour and crunchy."
         ]
+      },
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/dua-hanh.jpg",
+        "license": "CC BY 2.0",
+        "author": "adactio",
+        "source": "https://www.flickr.com/photos/74105777@N00/3027225608"
       }
     },
     {
@@ -11237,7 +11268,12 @@
         "nhâm nhi",
         "hải sản"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/cu-kieu-tom-kho.jpg",
+        "license": "Public Domain",
+        "author": "quachdaitrieu (RGB.vn)",
+        "source": "https://www.flickr.com/photos/143279016@N06/31731271202"
+      },
       "en": {
         "summary": "Crunchy sweet-sour pickled scallion bulbs with bright red dried shrimp, a Tết snack or side for sticky rice cake and braised pork.",
         "ingredients": [
