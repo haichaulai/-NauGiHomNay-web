@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "updatedAt": "2026-12-18",
+  "version": 10,
+  "updatedAt": "2026-12-19",
   "recipes": [
     {
       "id": "pho-bo",
@@ -1305,7 +1305,12 @@
         "Huế",
         "dân dã"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/com-hen.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Trinhthunga09",
+        "source": "https://commons.wikimedia.org/wiki/File:Com-hen-hue.jpg"
+      },
       "en": {
         "summary": "Cold rice tossed with stir-fried baby clams, herbs, pork crackling and peanuts, with sweet clam broth.",
         "ingredients": [
@@ -3025,7 +3030,12 @@
         "tiết kiệm",
         "nhanh"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/dau-sot-ca-chua.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:M%C3%B3n_%C4%83n_c%C3%BAng_T%E1%BA%A5t_Ni%C3%AAn_nh%C3%A0_m%C3%ACnh,_T%E1%BA%BFt_Nh%C3%A2m_D%E1%BA%A7n_2022_(%C4%91%E1%BA%ADu_h%C5%A9_s%E1%BB%91t_c%C3%A0)_(3).jpg"
+      },
       "en": {
         "summary": "Golden fried tofu in sweet-sour tomato sauce — cheap, quick, vegetarian-friendly and great with rice.",
         "ingredients": [
@@ -3103,7 +3113,12 @@
         "nhanh",
         "giải nhiệt"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/canh-rau-ngot.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Viethavvh",
+        "source": "https://commons.wikimedia.org/wiki/File:Canh_rau_s%E1%BA%AFng_n%E1%BA%A5u_th%E1%BB%8Bt_n%E1%BA%A1c.jpg"
+      },
       "en": {
         "summary": "A sweet, cooling broth with bruised katuk leaves — a 10-minute soup for busy days.",
         "ingredients": [
@@ -3438,7 +3453,12 @@
         "giải khát",
         "chay"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/che-dau-xanh.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:L%E1%BB%85_h%E1%BB%99i_%E1%BA%A9m_th%E1%BB%B1c_C%E1%BB%ADa_Vi%E1%BB%87t_th4n2023_%C4%91%E1%BA%B7c_s%E1%BA%A3n_m%C3%B3n_ch%C3%A8_Hu%E1%BA%BF_(ch%C3%A8_%C4%91%E1%BA%ADu_xanh_%C4%91%C3%A1nh).jpg"
+      },
       "en": {
         "summary": "Creamy mung beans with rich coconut milk and crushed ice — an afternoon thirst-quencher.",
         "ingredients": [
@@ -4377,7 +4397,12 @@
         "tiết kiệm",
         "nhanh"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/dau-phu-tam-hanh.jpg",
+        "license": "Public Domain",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BA%ADu_h%C5%A9_r%C3%A1n_chay,_t%E1%BA%A5t_ni%C3%AAn_nh%C3%A0_m%E1%BB%87_2018.jpg"
+      },
       "en": {
         "summary": "Fried tofu, crisp outside and soft inside, drenched in fragrant scallion fish sauce. Cheap and great with rice.",
         "ingredients": [
@@ -5111,7 +5136,12 @@
         "trẻ em",
         "cơm nhà"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/trung-chien-thit.jpg",
+        "license": "Public Domain",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:Tr%E1%BB%A9ng_r%C3%A1n_c%C3%BAng_t%E1%BA%A5t_ni%C3%AAn_m%E1%BA%ADu_tu%E1%BA%A5t_2018.jpg"
+      },
       "en": {
         "summary": "A thick, soft omelette with savory minced pork and scallions. Kids' favorite home dish.",
         "ingredients": [
@@ -6631,7 +6661,12 @@
         "cơm nhà",
         "đưa cơm"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/suon-ram-man.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:M%C3%B3n_s%C6%B0%E1%BB%9Dn_kho_ng4th8n2023_(1).jpg"
+      },
       "en": {
         "summary": "Spare ribs reduced with fish sauce, sugar and garlic until sticky and amber. A southern home-cooking staple.",
         "ingredients": [
@@ -7100,7 +7135,12 @@
         "cơm nhà",
         "ngày mưa"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/ga-kho-gung.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:M%C3%B3n_c%C3%BAng_T%E1%BA%BFt_n%C4%83m_2019_t%E1%BA%A1i_%C4%90%C3%B4ng_H%C3%A0_(g%C3%A0_kho_ng%C5%A9_v%E1%BB%8B_h%C6%B0%C6%A1ng)_(2).jpg"
+      },
       "en": {
         "summary": "Firm chicken braised with warming ginger, fish sauce and caramel. Comforting on cold rainy days.",
         "ingredients": [
@@ -7180,7 +7220,12 @@
         "nhanh",
         "đưa cơm"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/tom-rim.jpg",
+        "license": "CC0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:M%C3%B3n_t%C3%B4m_rim_h%C3%A0nh_t%C3%A2y_%E1%BB%9F_Q3_ng%C3%A0y_07_th%C3%A1ng_10_n%C4%83m_2019_(2).jpg"
+      },
       "en": {
         "summary": "Shrimp simmered red and glossy in a balanced salty-sweet sauce with garlic and shallots. A quick dish with rice.",
         "ingredients": [
@@ -7711,7 +7756,12 @@
         "chay",
         "nhanh"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/dau-hu-non-sot-nam.jpg",
+        "license": "CC BY-SA 2.0",
+        "author": "stu_spivack",
+        "source": "https://www.flickr.com/photos/35034346243@N01/81334029"
+      },
       "en": {
         "summary": "Silky soft tofu under a light sauce of shiitake and straw mushrooms. A gentle, easy vegetarian dish.",
         "ingredients": [
@@ -7796,7 +7846,12 @@
         "healthy",
         "nhanh"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/rau-cu-xao-thap-cam.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:D%C4%A9a_rau_x%C3%A0o_ng%C5%A9_s%E1%BA%AFc_nh%C3%A0_l%C3%A0m,_th%C3%A1ng_11_n%C4%83m_2020_(7).jpg"
+      },
       "en": {
         "summary": "Broccoli, carrot, green beans and mushrooms stir-fried crisp and bright with garlic. Colorful, nutritious and vegetarian.",
         "ingredients": [
@@ -7879,7 +7934,12 @@
         "nhanh",
         "healthy"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/canh-rong-bien-dau-hu.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:M%C3%B3n_%C4%83n_T%E1%BA%BFt_2023_(canh_rong_bi%E1%BB%83n_chay_c%C3%BAng_T%E1%BA%BFt)_(1).jpg"
+      },
       "en": {
         "summary": "Sweet, cooling seaweed and soft tofu in a clear broth. Quick, light and vegetarian.",
         "ingredients": [
@@ -8364,7 +8424,12 @@
         "trẻ em",
         "ngày mưa"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/chao-thit-bam.jpg",
+        "license": "CC BY-SA 2.0",
+        "author": "Phoebe Lim",
+        "source": "https://www.flickr.com/photos/71837271@N00/4873958273"
+      },
       "en": {
         "summary": "Smooth rice congee with minced pork, scallions and pepper. Easy to make, easy to eat — ideal for the sick and little ones.",
         "ingredients": [
@@ -8602,7 +8667,12 @@
         "giải khát",
         "chay"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/che-hat-sen-long-nhan.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_m%C3%ACnh_d%E1%BB%8Bp_L%E1%BB%85_2th9n2023_(ch%C3%A8_nh%C3%A3n_nh%E1%BB%A5c_h%E1%BA%A1t_sen)_(1).jpg"
+      },
       "en": {
         "summary": "Soft lotus seeds wrapped in sweet longan flesh in a light rock-sugar syrup. A Hue royal dessert.",
         "ingredients": [
@@ -8942,7 +9012,12 @@
         "cơm nhà",
         "tiết kiệm"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/thit-luoc.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:Cam_L%E1%BB%99_th5n2023_(m%C3%B3n_%C4%83n_%C4%91%E1%BB%8Ba_ph%C6%B0%C6%A1ng,_th%E1%BB%8Bt_lu%E1%BB%99c_Cam_L%E1%BB%99)_(1).jpg"
+      },
       "en": {
         "summary": "Pork belly boiled just right with springy skin, dipped in garlic-chili fish sauce or shrimp paste. A simple home dish you never tire of.",
         "ingredients": [
@@ -9124,7 +9199,12 @@
         "cơm nhà",
         "đưa cơm"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/ca-chien-nuoc-mam.jpg",
+        "license": "CC BY-SA 2.0",
+        "author": "pelican from Tokyo, Japan",
+        "source": "https://commons.wikimedia.org/wiki/File:Vietnamese_fried_fish_(2656425396).jpg"
+      },
       "en": {
         "summary": "Crispy fried fish drizzled with a sticky garlic fish-sauce caramel, salty and sweet in balance. A southern home favorite.",
         "ingredients": [
@@ -9656,7 +9736,12 @@
         "đưa cơm",
         "ngày mưa"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/nam-kho-tieu.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:M%C3%B3n_%C4%83n_c%C3%BAng_%C4%91%C6%B0a,_T%E1%BA%BFt_2022_(m%C3%B3n_n%E1%BA%A5m_x%C3%A0o_chay)_(4).jpg"
+      },
       "en": {
         "summary": "Chewy king oyster mushrooms braised in soy sauce, green peppercorns and caramel, as savory as a meat dish. A vegetarian rice companion.",
         "ingredients": [
@@ -9928,7 +10013,12 @@
         "sum họp",
         "ngày lạnh"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/lau-thai.jpg",
+        "license": "Public Domain",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:L%E1%BA%A9u_h%E1%BA%A3i_s%E1%BA%A3n_t%E1%BA%A1i_Aellmall_n%C4%83m_2016_(6).jpg"
+      },
       "en": {
         "summary": "A hot and sour broth of lemongrass, lime leaves, galangal and chili sate for dipping shrimp, squid, mushrooms and greens. A cozy family dinner on cold days.",
         "ingredients": [
@@ -10198,7 +10288,12 @@
         "cơm nhà",
         "hải sản"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/tom-rang-thit.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:Phan_Thi%E1%BA%BFt_ng23th7n2023_(b%E1%BB%AFa_%C4%83n_t%E1%BB%91i,_m%C3%B3n_t%C3%B4m_kho_th%E1%BB%8Bt)_(2).jpg"
+      },
       "en": {
         "summary": "Bright red shrimp and crispy-edged pork belly glazed in fish sauce and sugar. A classic northern rice companion.",
         "ingredients": [
@@ -10277,7 +10372,12 @@
         "healthy",
         "giải khát"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/sua-chua.jpg",
+        "license": "CC BY 2.0",
+        "author": "ljguitar",
+        "source": "https://www.flickr.com/photos/75218757@N00/4360159023"
+      },
       "en": {
         "summary": "Smooth, mildly tangy yogurt with a hint of richness from condensed milk. Make one batch for the whole week; even better frozen with fruit.",
         "ingredients": [
@@ -10437,7 +10537,12 @@
         "cơm nhà",
         "người ốm"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/trung-hap-thit.jpg",
+        "license": "CC BY 3.0",
+        "author": "Nguyen Thi Quynh Tram",
+        "source": "https://commons.wikimedia.org/wiki/File:Cha_trung_muoi.jpg"
+      },
       "en": {
         "summary": "Silky steamed egg like a savory custard, with minced pork and wood ear mushrooms. Soft and easy to eat for kids and grandparents alike.",
         "ingredients": [
@@ -10794,7 +10899,12 @@
         "Tết miền Bắc",
         "ngày lạnh"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/canh-mang-mong-gio.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:M%C3%B3n_c%C3%BAng_T%E1%BA%BFt_n%C4%83m_2019_t%E1%BA%A1i_%C4%90%C3%B4ng_H%C3%A0_(t%C3%B4_m%C4%83ng_l%C6%B0%E1%BB%A1i_l%E1%BB%A3n_h%E1%BA%A7m_x%C6%B0%C6%A1ng)_(1).jpg"
+      },
       "en": {
         "summary": "Chewy dried bamboo shoots simmered with tender pork hock in a deep, sweet broth. A must on the northern Tết table.",
         "ingredients": [
@@ -11641,7 +11751,12 @@
         "sum họp",
         "Hà Nội"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/lau-rieu-cua-bap-bo.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:M%C3%B3n_l%E1%BA%A9u_%C4%83n_v%E1%BB%9Bi_th%E1%BB%8Bt_b%C3%B2_%E1%BB%9F_H%C3%A0_N%E1%BB%99i_th%C3%A1ng_2_n%C4%83m_2018_(4).jpg"
+      },
       "en": {
         "summary": "A gently sour field-crab hotpot with rich crab roe, for dipping beef shank, fried tofu and morning glory: a cozy dish for cold nights.",
         "ingredients": [
@@ -11730,7 +11845,12 @@
         "cơm nhà",
         "thanh đạm"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/canh-ca-ro-cai.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "VutruHancho",
+        "source": "https://commons.wikimedia.org/wiki/File:Canh-ca-ro-dong-thai-binh-viet-nam.jpg"
+      },
       "en": {
         "summary": "Freshwater climbing perch, flaked and simmered with peppery mustard greens and ginger, for a sweet, warming broth.",
         "ingredients": [
@@ -11986,7 +12106,12 @@
         "Hà Nội",
         "chay được"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/xoi-ngo.jpg",
+        "license": "CC BY 3.0",
+        "author": "Nguyen Thi Quynh Tram",
+        "source": "https://commons.wikimedia.org/wiki/File:Xoi_bap.JPG"
+      },
       "en": {
         "summary": "Soft-cooked sticky corn mixed with glutinous rice, topped with mashed mung beans, fried shallots and sesame salt: a Hanoi breakfast staple.",
         "ingredients": [
@@ -12250,7 +12375,12 @@
         "Hà Nội",
         "món sáng"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/bun-ngan.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Tonbi ko",
+        "source": "https://commons.wikimedia.org/wiki/File:Mi%E1%BA%BFn_ngan_t%E1%BA%A1i_Ninh_B%C3%ACnh.jpg"
+      },
       "en": {
         "summary": "A clear, sweet Muscovy duck broth with dried bamboo shoots and chewy duck meat, dipped in ginger fish sauce and eaten with Vietnamese coriander.",
         "ingredients": [
@@ -12514,7 +12644,12 @@
         "ngày lạnh",
         "ăn vặt"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/banh-duc-nong.jpg",
+        "license": "CC BY 2.0",
+        "author": "librarianidol",
+        "source": "https://www.flickr.com/photos/12938647@N00/54287722192"
+      },
       "en": {
         "summary": "Silky rice-flour pudding served hot with sweet fish-sauce broth, a pork and wood-ear topping and fried shallots: a cold-day afternoon treat.",
         "ingredients": [
@@ -14653,7 +14788,12 @@
         "cơm nhà",
         "đưa cơm"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/thit-kho-tieu.jpg",
+        "license": "CC0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:N%E1%BB%93i_th%E1%BB%8Bt_heo_kho_ng3th7n2022_(1).jpg"
+      },
       "en": {
         "summary": "Pork belly braised down with caramel, fish sauce and lots of black pepper until sticky, savory-sweet and peppery, great with rice.",
         "ingredients": [
@@ -15197,7 +15337,12 @@
         "trẻ em",
         "chay"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/sinh-to-bo.jpg",
+        "license": "Public Domain",
+        "author": "Hoangkid",
+        "source": "https://commons.wikimedia.org/wiki/File:Sinh_t%E1%BB%91_b%C6%A1.jpg"
+      },
       "en": {
         "summary": "Creamy avocado blended with condensed milk, fresh milk and ice: rich, smooth and cold, ready in 10 minutes.",
         "ingredients": [
@@ -15280,7 +15425,12 @@
         "healthy",
         "chay"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/nuoc-chanh-sa.jpg",
+        "license": "CC BY 2.0",
+        "author": "raramaurina",
+        "source": "https://www.flickr.com/photos/51854834@N00/8776328521"
+      },
       "en": {
         "summary": "Fragrant lemongrass tea with lime juice, honey and a slice of ginger, cooling over ice or soothing warm.",
         "ingredients": [
@@ -15457,7 +15607,12 @@
         "đưa cơm",
         "nhanh"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/dau-hu-chien-sa.jpg",
+        "license": "CC BY-SA 2.0",
+        "author": "wonderyort",
+        "source": "https://www.flickr.com/photos/11112304@N00/3831454537"
+      },
       "en": {
         "summary": "Golden fried tofu tossed with crispy minced lemongrass, chili and vegetarian seasoning: fragrant, spicy and great with rice.",
         "ingredients": [
@@ -15803,7 +15958,12 @@
         "giải khát",
         "chay"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/thach-dua.jpg",
+        "license": "CC BY 2.0",
+        "author": "goosmurf",
+        "source": "https://www.flickr.com/photos/19349404@N00/1349835161"
+      },
       "en": {
         "summary": "Two-layer jelly with clear coconut water and creamy coconut milk, chilled until cool; set it in carp molds for Mid-Autumn.",
         "ingredients": [
