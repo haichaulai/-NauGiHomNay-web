@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "updatedAt": "2026-12-19",
   "recipes": [
     {
@@ -7049,7 +7049,12 @@
         "ngày lễ",
         "giải nhiệt"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/goi-ngo-sen.jpg",
+        "license": "CC0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:Ti%E1%BB%87c_%C4%91%E1%BB%A9ng_Nh%C3%A0_h%C3%A0ng_%C4%90%E1%BA%A1i_D%C6%B0%C6%A1ng_v%E1%BB%9Bi_e.Th%E1%BA%A3o,_ng1th5n2022_(d%C4%A9a_ng%C3%B3_sen)_(1).jpg"
+      },
       "en": {
         "summary": "Crunchy lotus stems tossed with shrimp, pork, carrot, herbs and peanuts. A light festive starter.",
         "ingredients": [
@@ -13441,7 +13446,12 @@
         "nhâm nhi",
         "hải sản"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/hen-xuc-banh-da.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Phương Huy",
+        "source": "https://commons.wikimedia.org/wiki/File:M%C3%B3n_h%E1%BA%BFn_x%C3%A0o_t%E1%BA%A1i_qu%C3%A1n_m%C3%AC_qu%E1%BA%A3ng_Lan_%E1%BB%9F_T%C3%A2n_Ph%C3%BA,_n%C4%83m_2016_v%E1%BB%9Bi_eHy_(1).jpg"
+      },
       "en": {
         "summary": "Baby clams stir-fried with lemongrass, chili and herbs, scooped up with crisp grilled rice crackers: a humble riverside snack.",
         "ingredients": [
@@ -13799,7 +13809,12 @@
         "ăn vặt",
         "trẻ em"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/banh-trang-nuong.jpg",
+        "license": "CC0",
+        "author": "Blueconcorde",
+        "source": "https://commons.wikimedia.org/wiki/File:Banh_trang_nuong_dalat.jpg"
+      },
       "en": {
         "summary": "Rice paper grilled over charcoal and topped with quail egg, spring onions, sausage, dried shrimp and chili sauce: a chilly Đà Lạt night snack.",
         "ingredients": [
@@ -14154,7 +14169,12 @@
         "đặc sản",
         "món sáng"
       ],
-      "image": null,
+      "image": {
+        "url": "https://haichaulai.github.io/-NauGiHomNay-web/assets/dishes/banh-canh-trang-bang.jpg",
+        "license": "CC BY 2.0",
+        "author": "SauceSupreme",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_canh_gi%C3%B2_heo.jpg"
+      },
       "en": {
         "summary": "Soft rice-flour noodles in a sweet pork-hock broth, eaten with boiled pork rolled in dew-dried rice paper and wild herbs.",
         "ingredients": [
